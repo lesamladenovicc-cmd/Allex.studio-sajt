@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Try an AI workflow: a demo on your screen | Alexx</title>
+  <meta name="description" content="Send a made up request and watch it get written down, sorted, given to a person and answered. Nothing is sent or saved.">
+  <link rel="canonical" href="https://allex.website/demo">
+  <link rel="alternate" hreflang="en" href="https://allex.website/demo">
+  <link rel="alternate" hreflang="sr-Latn" href="https://allex.website/rs/demo">
+  <link rel="alternate" hreflang="x-default" href="https://allex.website/demo">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aleksandar Mladenović">
+  <meta property="og:title" content="Try an AI workflow: a demo on your screen | Alexx">
+  <meta property="og:description" content="Send a made up request and watch it get written down, sorted, given to a person and answered. Nothing is sent or saved.">
+  <meta property="og:url" content="https://allex.website/demo">
+  <meta property="og:image" content="https://allex.website/og/demo.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Alexx at a restaurant table at night, next to a warm lamp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#07131C">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.className = 'js'</script>
+  <script src="/js/site.js" defer></script>
+  <script src="/js/demo.js" defer></script>
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script src="/_vercel/insights/script.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Try an AI workflow: a demo on your screen",
+  "url": "https://allex.website/demo",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "@id": "https://allex.website/#alexx",
+    "name": "Aleksandar Mladenović",
+    "alternateName": "Alexx",
+    "url": "https://allex.website/about"
+  }
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap top-in">
+  <a class="logo" href="/"><img src="/logo.svg" alt="" width="32" height="28">Aleksandar</a>
+  <nav class="links" aria-label="Main">
+    <a href="/consulting">Consulting</a>
+    <a href="/ai-workflows">AI workflows</a>
+    <a href="/websites">Websites</a>
+    <a href="/freelance">Freelance</a>
+    <a href="/work">Work</a>
+    <a href="/about">About</a>
+    <a href="#kontakt">Contact</a>
+  </nav>
+  <details class="phone-menu">
+    <summary><span class="burger"></span><span class="sr">Menu</span></summary>
+    <nav aria-label="Main, phone">
+      <a href="/consulting">Consulting</a>
+      <a href="/ai-workflows">AI workflows</a>
+      <a href="/websites">Websites</a>
+      <a href="/freelance">Freelance</a>
+      <a href="/work">Work</a>
+      <a href="/about">About</a>
+      <a href="#kontakt">Contact</a>
+    </nav>
+  </details>
+</div></header>
+
+<main id="main">
+<section class="page-head check-head has-wa"><div class="wrap">
+  <h1>Send a request. <span class="wave">Watch what happens to it.</span></h1>
+  <p class="lead">This demo runs only on your screen. Nothing is sent or saved.</p>
+  <p class="soft" lang="sr-Latn"><a href="/rs/demo" hreflang="sr-Latn">Demo na srpskom</a></p>
+  <div class="check card" id="demo-story">
+    <p class="made-up">Made up example</p>
+    <h2>What happens to one request</h2>
+    <p>Dana Miller writes: “Water is coming through the bedroom ceiling since last night. Can someone come today?”</p>
+    <div class="found"><ol><li><div><h3>It gets written down</h3><p>A new row in the spreadsheet: today, 9:12, Dana Miller, 555 010 0142, and the message. Nobody had to type it.</p></div></li><li><div><h3>It gets sorted</h3><p><span class="tag">Urgent</span></p><p>Sorted as urgent because of: water, today.</p></div></li><li><div><h3>Someone owns it</h3><p>Marko, call back by 10:00.</p></div></li><li><div><h3>A reply is ready</h3><p>“Hi Dana, thanks for telling us. This sounds urgent, so Marko will call you by 10:00.” It waits for a person. In a real setup you choose if replies wait for your yes.</p></div></li><li><div><h3>Nothing gets forgotten</h3><p>A reminder for the office, not for the customer: “Check tomorrow at 9:00 that Dana got a visit.”</p></div></li></ol></div>
+  </div>
+  <div class="demo" id="demo" hidden>
+    <form class="card" id="demo-form">
+      <h2>A customer writes to you</h2>
+      <div class="pills" role="group" aria-label="Examples"><button class="pill" type="button" data-example="0" aria-pressed="true">A leak</button><button class="pill" type="button" data-example="1" aria-pressed="false">A price question</button><button class="pill" type="button" data-example="2" aria-pressed="false">An unclear one</button></div>
+      <div class="field"><label for="d-name">Name</label><input id="d-name" type="text" maxlength="80" autocomplete="off" value="Dana Miller"></div>
+      <div class="field"><label for="d-phone">Phone</label><input id="d-phone" type="text" maxlength="40" autocomplete="off" value="555 010 0142"></div>
+      <div class="field"><label for="d-text">What do they need?</label><textarea id="d-text" maxlength="1000">Water is coming through the bedroom ceiling since last night. Can someone come today?</textarea></div>
+      <button class="btn main" id="demo-send" type="submit">Send the request</button>
+      <p class="small">The people here are made up. Change anything you like.</p>
+    </form>
+    <div class="card" id="demo-out">
+      <h2>What happens to it</h2>
+      <p id="demo-wait" style="margin-top:14px">Press “Send the request” and go one step at a time.</p>
+      <dl class="record" id="demo-record" hidden><div><dt>Time</dt><dd data-cell="time"></dd></div><div><dt>Name</dt><dd data-cell="name"></dd></div><div><dt>Phone</dt><dd data-cell="phone"></dd></div><div><dt>Type</dt><dd data-cell="type"></dd></div><div><dt>Owner</dt><dd data-cell="owner"></dd></div><div><dt>Reminder</dt><dd data-cell="remind"></dd></div><div class="full"><dt>What they need</dt><dd data-cell="need"></dd></div></dl>
+      <div class="found"><ol id="demo-steps" aria-live="polite" aria-relevant="additions"></ol></div>
+      <button class="btn main" id="demo-next" type="button" hidden>Next step</button>
+    </div>
+  </div>
+  <div class="ask card" id="demo-ask" hidden>
+    <h2 id="ask-title">What do you copy by hand every week?</h2>
+    <div class="field"><label for="d-week">One sentence is enough</label><input id="d-week" type="text" maxlength="300" placeholder="Orders from email into a spreadsheet"></div>
+    <div class="btns">
+      <a class="btn main" id="demo-wa" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%20tried%20the%20demo.%20What%20we%20do%20by%20hand%20every%20week%3A%20" target="_blank" rel="noopener">Send it on WhatsApp</a>
+      <button class="btn main" id="demo-mail" type="button">Send it with the form</button>
+    </div>
+  </div>
+  <p class="soft" style="margin-top:26px">This demo sorts by simple word rules. In a real workflow AI reads the message, and unclear ones still go to a person.</p>
+</div></section>
+<script type="application/json" id="demo-words">{"send": "Send the request", "resend": "Send it again", "next": "Next step", "again": "Start again", "notyet": "not yet", "noname": "No name", "nophone": "No phone", "notext": "Empty message", "time": "Today, 9:12", "steps": ["It gets written down", "It gets sorted", "Someone owns it", "A reply is ready", "Nothing gets forgotten"], "s1": "A new row in your spreadsheet. Nobody had to type it.", "types": {"urgent": "Urgent", "quote": "Quote", "question": "Question", "person": "Needs a person"}, "why": {"urgent": "Sorted as urgent because of: ", "quote": "Sorted as a quote because of: ", "question": "Sorted as a question because of: "}, "whynone": "No word on my list matched, so a person reads it first. Better to ask than to guess.", "whytie": "It fits two groups equally: {a} and {b}. So a person decides. Better to ask than to guess.", "whyempty": "The message is empty, so a person has to look at it.", "owner": {"urgent": "Marko, call back by 10:00", "quote": "Ivana, call back by 12:00", "question": "Ivana, answer by 12:00", "person": "Ivana, read it and call by 11:00"}, "s3": "One name and one time. Nobody has to ask who took it.", "s3phone": "No phone number came in. A real form would ask for it before sending.", "hi": "Hi {n}, ", "hi0": "Hi, ", "reply": {"urgent": "thanks for telling us. This sounds urgent, so Marko will call you by 10:00. If it gets worse before that, please call the office.", "quote": "thanks for asking. To give you a fair price, we need to ask you a few things first. Ivana will call you by 12:00.", "question": "thanks for your question. Ivana will check it and answer you by 12:00.", "person": "thanks for writing. We want to understand you correctly, so Ivana will call you by 11:00."}, "s4": "It waits for a person. In a real setup you choose if replies wait for your yes.", "good": "Looks good", "change": "Let me change it", "done": "Done", "edit": "Your reply", "ok": "Approved by you. In this demo it goes nowhere.", "s5": "A reminder for your office, not for the customer:", "remind": {"urgent": "Check tomorrow at 9:00 that {n} got a visit.", "quote": "Check tomorrow at 9:00 that {n} got a call about the price.", "question": "Check tomorrow at 9:00 that {n} got an answer.", "person": "Check tomorrow at 9:00 that someone talked to {n}."}, "who0": "the customer", "remindcell": "Tomorrow, 9:00", "wa": "Hi Alexx, I tried the demo. What we do by hand every week: ", "form": "I tried the demo. What we do by hand every week: ", "need": "AI workflow", "examples": [["Dana Miller", "555 010 0142", "Water is coming through the bedroom ceiling since last night. Can someone come today?"], ["Chris Hall", "555 010 0167", "Hi, how much would a new system cost for a house with 3 bedrooms? The old one is 15 years old."], ["Pat Jones", "555 010 0118", "Hi, it’s about the thing we talked about last week. Is that still possible?"]]}</script>
+</main>
+
+<section class="section contact" id="kontakt" aria-labelledby="contact-title">
+  <div class="wrap contact-in">
+    <div>
+      <p class="label">Contact</p>
+      <h2 id="contact-title">What do you keep doing by hand?</h2>
+      <p style="margin:24px 0 30px">Describe it the way you’d explain it to a new employee. I’ll tell you if it’s worth automating. A setup is $1,000, and we agree on the scope first.</p>
+      <a class="btn main" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%27d%20like%20to%20automate%20something.%20Right%20now%20we%20do%20this%20by%20hand%3A%20" target="_blank" rel="noopener">Tell me what to automate</a>
+      <p class="alt">No WhatsApp? <a href="#contact-form" data-need="AI workflow">Use the form.</a></p>
+      <p><a class="under" href="/call">Rather talk? Pick a time</a></p>
+      <dl class="ways">
+        <div><dt>Phone</dt><dd><a href="tel:+381605339990">+381 60 533 9990</a><p>Calls, Serbian and English, weekdays 15:00 to 19:00 Belgrade time</p></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%27d%20like%20to%20automate%20something.%20Right%20now%20we%20do%20this%20by%20hand%3A%20" target="_blank" rel="noopener">+1 808 698 2324</a><p>WhatsApp messages, any time. I usually reply the same day.</p></dd></div>
+        <div><dt>Email</dt><dd><span data-mail>Use the form or WhatsApp instead</span></dd></div>
+      </dl>
+    </div>
+    <div>
+    <div class="next"><h3>What happens next</h3><ul class="ticks"><li>I read your message myself.</li><li>I usually reply the same day.</li><li>I tell you if I can help and what the next step is.</li></ul></div>
+    <form class="card" id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
+      <h3>Or write it here</h3>
+      <input type="hidden" name="_subject" value="New message from allex.website, Demo">
+      <input type="hidden" name="page" value="Demo">
+      <div class="trap" aria-hidden="true"><label for="f-trap">Leave this empty</label><input id="f-trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="f-contact">Phone or email</label><input id="f-contact" name="contact" type="text" placeholder="+1 555 010 0199" required></div>
+      <div class="field"><label for="f-need">What do you need?</label><input id="f-need" name="need" type="text" value="AI workflow" placeholder="Advice, a website, an idea" required></div>
+      <div class="field"><label for="f-message">Your message</label><textarea id="f-message" name="message" required></textarea></div>
+      <button class="btn" type="submit">Send the message</button>
+      <p class="only">I use this only to answer you. <a href="/privacy">Privacy</a></p>
+      <p class="status" id="form-status" role="status" tabindex="-1" hidden></p>
+    </form>
+    </div>
+  </div>
+</section>
+
+<a class="float" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%27d%20like%20to%20automate%20something.%20Right%20now%20we%20do%20this%20by%20hand%3A%20" target="_blank" rel="noopener" aria-label="Message me on WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.02 3C9.4 3 4 8.36 4 15c0 2.29.65 4.44 1.77 6.27L4 29l7.94-1.72A11.9 11.9 0 0 0 16.02 27C22.64 27 28 21.64 28 15S22.64 3 16.02 3Zm6.98 16.87c-.3.84-1.72 1.6-2.38 1.68-.61.08-1.37.11-2.21-.14-.51-.15-1.16-.37-2-.72-3.53-1.52-5.84-5.07-6.02-5.31-.18-.24-1.43-1.9-1.43-3.62s.9-2.57 1.22-2.92c.32-.35.7-.44.93-.44.24 0 .47 0 .68.01.22.01.51-.08.8.61.3.7 1.01 2.42 1.1 2.6.09.18.15.39.03.63-.12.24-.18.39-.36.6-.18.21-.38.47-.54.63-.18.18-.37.38-.16.74.21.36.93 1.53 2 2.48 1.37 1.22 2.53 1.6 2.89 1.78.36.18.57.15.78-.09.21-.24.9-1.05 1.14-1.41.24-.36.48-.3.8-.18.33.12 2.08.98 2.44 1.16.36.18.6.27.68.42.09.15.09.85-.21 1.69Z"/></svg></a>
+
+<footer class="foot"><div class="wrap">
+  <p><img src="/logo.svg" alt="" width="30" height="26">Aleksandar Mladenović, Belgrade, Serbia</p>
+  <div><h2>Services</h2><ul>
+    <li><a href="/consulting">Consulting</a></li>
+    <li><a href="/ai-workflows">AI workflows</a></li>
+    <li><a href="/websites">Websites</a></li>
+    <li><a href="/freelance">Freelance</a></li>
+    <li><a href="/partners">Partners</a></li>
+  </ul></div>
+  <div><h2>See it first</h2><ul>
+    <li><a href="/work">Work</a></li>
+    <li><a href="/demo">Demo</a></li>
+    <li><a href="/sample-plan">Sample plan</a></li>
+    <li><a href="/check">2 minute check</a></li>
+    <li><a href="/guides">Guides</a></li>
+  </ul></div>
+  <div><h2>Me</h2><ul>
+    <li><a href="/about">About</a></li>
+    <li><a href="/call">Pick a time</a></li>
+    <li><a href="/privacy">Privacy</a></li>
+  </ul></div>
+</div></footer>
+</body>
+</html>

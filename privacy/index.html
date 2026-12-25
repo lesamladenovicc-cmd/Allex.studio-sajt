@@ -84,7 +84,7 @@
   <div class="wrap split">
     <h2>In plain words</h2>
     <div class="rows">
-      <div><h3>What the form collects</h3><p>Your name, your phone number or email, what you need and your message. It also tells me which page you wrote from. If you do the <a href="/check">2 minute check</a>, your answers stay in your browser unless you send them to me.</p></div>
+      <div><h3>What the form collects</h3><p>Your name, your phone number or email, what you need and your message. It also tells me which page you wrote from. If you do the <a href="/check">2 minute check</a>, your answers stay in your browser unless you send them to me. The <a href="/demo">demo</a> and the page where you <a href="/call">pick a time</a> work the same way.</p></div>
       <div><h3>Where the form goes</h3><p>Formspree receives it and sends it to my email inbox. Formspree works in the United States and may also collect technical details, such as your IP address and browser type. Here is <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener">Formspree’s privacy policy</a>.</p></div>
       <div><h3>WhatsApp</h3><p>If you write to me there, your message goes through WhatsApp and its own privacy rules apply.</p></div>
       <div><h3>The visit counter</h3><p>I use Vercel Web Analytics to see how many people visit. For each visit it can store the time, the page, the site you came from, your rough location, and your device, system and browser. It doesn’t use third party cookies, and it drops the visitor session after 24 hours. Here is <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener">what Vercel says about it</a>.</p></div>
@@ -101,6 +101,8 @@
       <h2 id="contact-title">Questions about your data?</h2>
       <p style="margin:24px 0 30px">Ask me, or tell me what to delete.</p>
       <a class="btn main" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%20have%20a%20question%20about%20my%20data%3A%20" target="_blank" rel="noopener">Message me on WhatsApp</a>
+      <p class="alt">No WhatsApp? <a href="#contact-form" data-need="A question about my data">Use the form.</a></p>
+      <p><a class="under" href="/call">Rather talk? Pick a time</a></p>
       <dl class="ways">
         <div><dt>Phone</dt><dd><a href="tel:+381605339990">+381 60 533 9990</a><p>Calls, Serbian and English, weekdays 15:00 to 19:00 Belgrade time</p></dd></div>
         <div><dt>WhatsApp</dt><dd><a href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%20have%20a%20question%20about%20my%20data%3A%20" target="_blank" rel="noopener">+1 808 698 2324</a><p>WhatsApp messages, any time. I usually reply the same day.</p></dd></div>
@@ -116,7 +118,7 @@
       <div class="trap" aria-hidden="true"><label for="f-trap">Leave this empty</label><input id="f-trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
       <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
       <div class="field"><label for="f-contact">Phone or email</label><input id="f-contact" name="contact" type="text" placeholder="+1 555 010 0199" required></div>
-      <div class="field"><label for="f-need">What do you need?</label><input id="f-need" name="need" type="text" value="" placeholder="Advice, a website, an idea" required></div>
+      <div class="field"><label for="f-need">What do you need?</label><input id="f-need" name="need" type="text" value="A question about my data" placeholder="Advice, a website, an idea" required></div>
       <div class="field"><label for="f-message">Your message</label><textarea id="f-message" name="message" required></textarea></div>
       <button class="btn" type="submit">Send the message</button>
       <p class="only">I use this only to answer you. <a href="/privacy">Privacy</a></p>
@@ -130,17 +132,25 @@
 
 <footer class="foot"><div class="wrap">
   <p><img src="/logo.svg" alt="" width="30" height="26">Aleksandar Mladenović, Belgrade, Serbia</p>
-  <ul>
-    <li><a href="/">Home</a></li>
+  <div><h2>Services</h2><ul>
     <li><a href="/consulting">Consulting</a></li>
     <li><a href="/ai-workflows">AI workflows</a></li>
     <li><a href="/websites">Websites</a></li>
     <li><a href="/freelance">Freelance</a></li>
+    <li><a href="/partners">Partners</a></li>
+  </ul></div>
+  <div><h2>See it first</h2><ul>
     <li><a href="/work">Work</a></li>
-    <li><a href="/about">About</a></li>
+    <li><a href="/demo">Demo</a></li>
+    <li><a href="/sample-plan">Sample plan</a></li>
     <li><a href="/check">2 minute check</a></li>
+    <li><a href="/guides">Guides</a></li>
+  </ul></div>
+  <div><h2>Me</h2><ul>
+    <li><a href="/about">About</a></li>
+    <li><a href="/call">Pick a time</a></li>
     <li><a href="/privacy">Privacy</a></li>
-  </ul>
+  </ul></div>
 </div></footer>
 </body>
 </html>

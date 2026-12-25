@@ -47,8 +47,24 @@
     }
   }
 
+  /* Everything that leads to the form goes through here. It never overwrites what the visitor typed. */
   var form = $('contact-form');
-  var lastNeed = '';
+  var lastNeed = '', lastText = '';
+  var toForm = function (need, text) {
+    var f = form.elements, old = f.message.value;
+    if (need && (!f.need.value.trim() || f.need.value === lastNeed || f.need.value === f.need.defaultValue)) f.need.value = lastNeed = need;
+    if (text) {
+      if (lastText && old.indexOf(lastText) >= 0) f.message.value = old.replace(lastText, function () { return text; });
+      else f.message.value = old.trim() ? old + '\n\n' + text : text;
+      lastText = text;
+    }
+    form.scrollIntoView();
+    ([f.name, f.contact, f.need, f.message].filter(function (x) { return !x.value.trim(); })[0] || f.message).focus({ preventScroll: true });
+  };
+  window.toForm = toForm;
+  document.querySelectorAll('a[href="#contact-form"]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); toForm(a.dataset.need); });
+  });
 
   /* The menu writes the message */
   var note = $('note');
@@ -106,38 +122,47 @@
 
     $('note-send').addEventListener('click', function () {
       if (nameField.value.trim()) form.elements.name.value = nameField.value.trim();
-      var need = chosen().map(function (p) { return p.dataset.name; }).join(', ');
-      /* never overwrite something the visitor typed in the form */
-      if (need && (!form.elements.need.value || form.elements.need.value === lastNeed)) form.elements.need.value = lastNeed = need;
-      if (wordsField.value.trim() && !form.elements.message.value.trim()) form.elements.message.value = wordsField.value.trim();
-      $('kontakt').scrollIntoView();
-      (form.elements.name.value ? form.elements.contact : form.elements.name).focus({ preventScroll: true });
+      toForm(chosen().map(function (p) { return p.dataset.name; }).join(', '), wordsField.value.trim());
     });
     update();
   }
 
-  /* Copy buttons */
-  document.querySelectorAll('[data-copy]').forEach(function (b) {
-    b.setAttribute('aria-live', 'polite');
-    b.addEventListener('click', function () {
-      var from = $(b.dataset.copy), done = function (t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copy'; }, 2500); };
-      var select = function () { window.getSelection().selectAllChildren(from); done('Selected, now copy it'); };
-      if (navigator.clipboard) navigator.clipboard.writeText(from.textContent).then(function () { done('Copied'); }, select); else select();
-    });
-  });
-
-  /* Contact form */
   var T = document.documentElement.lang === 'en' ? {
+    copy: 'Copy', copied: 'Copied', selected: 'Selected, now copy it',
     sending: 'Sending',
     sent: "Your message is sent. I usually reply the same day. If it's urgent, ", urgent: 'write to me on WhatsApp',
     failed: "Your message didn't go through. Your text is still here, so you can try again. ",
     link: 'Send it on WhatsApp', hi: 'Hi Alexx, this is ', need: '. I need: '
   } : {
+    copy: 'Kopirajte', copied: 'Kopirano', selected: 'Označeno, sada kopirajte',
     sending: 'Šalje se',
     sent: 'Poruka je poslata. Obično odgovaram istog dana. Ako je hitno, ', urgent: 'pišite mi na WhatsApp',
     failed: 'Poruka nije poslata. Tekst je i dalje tu, pa možete da pokušate ponovo. ',
     link: 'Pošaljite je na WhatsApp', hi: 'Zdravo Alexx, ja sam ', need: '. Treba mi: '
   };
+
+  /* Copy buttons */
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.setAttribute('aria-live', 'polite');
+    b.addEventListener('click', function () {
+      var from = $(b.dataset.copy), done = function (t) { b.textContent = t; setTimeout(function () { b.textContent = T.copy; }, 2500); };
+      var select = function () { window.getSelection().selectAllChildren(from); done(T.selected); };
+      if (navigator.clipboard) navigator.clipboard.writeText(from.textContent).then(function () { done(T.copied); }, select); else select();
+    });
+  });
+
+  /* Print buttons: only the part they belong to goes on paper */
+  document.querySelectorAll('[data-print]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var part = $(b.dataset.print), page = document.body.classList, always = page.contains('print-part');
+      part.classList.add('prints');
+      page.add('print-part');
+      if (!always) window.addEventListener('afterprint', function () { part.classList.remove('prints'); page.remove('print-part'); }, { once: true });
+      window.print();
+    });
+  });
+
+  /* Contact form */
   if (form) {
     var button = form.querySelector('button[type=submit]'), label = button.textContent, status = $('form-status');
     form.addEventListener('submit', function (e) {

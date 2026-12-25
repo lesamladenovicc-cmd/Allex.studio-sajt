@@ -11,14 +11,14 @@
     var hint = li.querySelector('.hint');
     return {
       q: li.querySelector('h2').textContent, hint: hint ? hint.textContent : '', fix: li.querySelector('.fix').textContent,
-      miss: li.dataset.miss, why: li.dataset.why, test: li.dataset.test, no: li.dataset.no, ns: li.dataset.ns
+      guide: li.dataset.guide, guideName: li.dataset.guideName, miss: li.dataset.miss, why: li.dataset.why, test: li.dataset.test, no: li.dataset.no, ns: li.dataset.ns
     };
   });
   var ORDER = [0, 3, 6, 7, 5, 1, 2, 4];
   var OFFLINE = [6, 7];
 
   /* Answers live only here, until the page is closed */
-  var site = '', answers = {}, at = -1, lastAuto = '';
+  var site = '', answers = {}, at = -1;
 
   var el = function (tag, text, cls) {
     var x = document.createElement(tag);
@@ -103,6 +103,12 @@
       d.appendChild(el('p', it.why));
       if (unsure) d.appendChild(el('p', W.test + it.test));
       d.appendChild(el('p', (unsure ? W.ifno : W.todo) + it.fix, 'do'));
+      if (it.guide) {
+        var p = el('p', W.guide), a = el('a', it.guideName);
+        a.href = it.guide;
+        p.appendChild(a);
+        d.appendChild(p);
+      }
       li.appendChild(d);
       ol.appendChild(li);
     });
@@ -117,14 +123,7 @@
   $('check-again').addEventListener('click', function () { site = ''; answers = {}; at = -1; show(true); });
 
   /* Adds the result to the message field and keeps everything the visitor typed */
-  $('check-form').addEventListener('click', function () {
-    var f = $('contact-form').elements, text = (business() + cameUp()).trim(), now = f.message.value;
-    if (lastAuto && now.indexOf(lastAuto) >= 0) f.message.value = now.replace(lastAuto, function () { return text; });
-    else f.message.value = now.trim() ? now + '\n\n' + text : text;
-    lastAuto = text;
-    $('kontakt').scrollIntoView();
-    (f.name.value ? f.contact : f.name).focus({ preventScroll: true });
-  });
+  $('check-form').addEventListener('click', function () { window.toForm('', (business() + cameUp()).trim()); });
 
   $('check-list').hidden = true;
   show(false);

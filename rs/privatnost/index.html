@@ -84,7 +84,7 @@
   <div class="wrap split">
     <h2>Jednostavno rečeno</h2>
     <div class="rows">
-      <div><h3>Šta formular prikuplja</h3><p>Vaše ime, broj telefona ili mejl, šta vam treba i vašu poruku. Vidim i sa koje stranice ste pisali. Ako uradite <a href="/rs/provera">proveru od 2 minuta</a>, odgovori ostaju u vašem pregledaču dok mi ih sami ne pošaljete.</p></div>
+      <div><h3>Šta formular prikuplja</h3><p>Vaše ime, broj telefona ili mejl, šta vam treba i vašu poruku. Vidim i sa koje stranice ste pisali. Ako uradite <a href="/rs/provera">proveru od 2 minuta</a>, odgovori ostaju u vašem pregledaču dok mi ih sami ne pošaljete. Isto važi za <a href="/rs/demo">demo</a> i za stranicu na kojoj <a href="/rs/poziv">birate termin</a>.</p></div>
       <div><h3>Gde formular stiže</h3><p>Prima ga Formspree i šalje na moj mejl. Formspree radi u Americi i može da prikupi i tehničke podatke, kao što su IP adresa i vrsta pregledača. Evo i <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener" hreflang="en">pravila privatnosti koja ima Formspree</a> (na engleskom).</p></div>
       <div><h3>WhatsApp</h3><p>Ako mi pišete tamo, poruka ide preko servisa WhatsApp i važe njegova pravila privatnosti.</p></div>
       <div><h3>Brojač poseta</h3><p>Koristim Vercel Web Analytics da vidim koliko ljudi poseti sajt. Za svaku posetu može da sačuva vreme, stranicu, sajt sa kog ste došli, približnu lokaciju, kao i uređaj, sistem i pregledač. Ne koristi kolačiće trećih strana, a podatak o sesiji briše posle 24 sata. Evo <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener" hreflang="en">šta o tome piše Vercel</a> (na engleskom).</p></div>
@@ -101,6 +101,8 @@
       <h2 id="contact-title">Imate pitanje o podacima?</h2>
       <p style="margin:24px 0 30px">Pitajte me ili napišite šta treba da obrišem.</p>
       <a class="btn main" href="https://wa.me/18086982324?text=Zdravo%20Alexx%2C%20imam%20pitanje%20o%20svojim%20podacima%3A%20" target="_blank" rel="noopener">Pišite mi na WhatsApp</a>
+      <p class="alt">Nemate WhatsApp? <a href="#contact-form" data-need="Pitanje o podacima">Pišite preko formulara.</a></p>
+      <p><a class="under" href="/rs/poziv">Radije biste da se čujemo? Izaberite termin</a></p>
       <dl class="ways">
         <div><dt>Telefon</dt><dd><a href="tel:+381605339990">+381 60 533 9990</a><p>Pozivi, na srpskom i engleskom, radnim danima od 15 do 19 časova po beogradskom vremenu</p></dd></div>
         <div><dt>WhatsApp</dt><dd><a href="https://wa.me/18086982324?text=Zdravo%20Alexx%2C%20imam%20pitanje%20o%20svojim%20podacima%3A%20" target="_blank" rel="noopener">+1 808 698 2324</a><p>WhatsApp poruke, u bilo koje vreme. Obično odgovaram istog dana.</p></dd></div>
@@ -116,7 +118,7 @@
       <div class="trap" aria-hidden="true"><label for="f-trap">Ostavite prazno</label><input id="f-trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
       <div class="field"><label for="f-name">Vaše ime</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
       <div class="field"><label for="f-contact">Telefon ili mejl</label><input id="f-contact" name="contact" type="text" placeholder="+381 60 000 0000" required></div>
-      <div class="field"><label for="f-need">Šta vam treba?</label><input id="f-need" name="need" type="text" value="" placeholder="Savet, sajt, ideja" required></div>
+      <div class="field"><label for="f-need">Šta vam treba?</label><input id="f-need" name="need" type="text" value="Pitanje o podacima" placeholder="Savet, sajt, ideja" required></div>
       <div class="field"><label for="f-message">Vaša poruka</label><textarea id="f-message" name="message" required></textarea></div>
       <button class="btn" type="submit">Pošaljite poruku</button>
       <p class="only">Koristim ovo samo da odgovorim na vašu poruku. <a href="/rs/privatnost">Privatnost</a></p>
@@ -130,17 +132,25 @@
 
 <footer class="foot"><div class="wrap">
   <p><img src="/logo.svg" alt="" width="30" height="26">Aleksandar Mladenović, Beograd, Srbija</p>
-  <ul>
-    <li><a href="/" hreflang="en">Početna</a></li>
+  <div><h2>Usluge</h2><ul>
     <li><a href="/rs">Konsalting</a></li>
-    <li><a href="/ai-workflows" hreflang="en">AI automatizacije</a></li>
-    <li><a href="/websites" hreflang="en">Sajtovi</a></li>
-    <li><a href="/freelance" hreflang="en">Freelance</a></li>
-    <li><a href="/work" hreflang="en">Radovi</a></li>
-    <li><a href="/about" hreflang="en">O meni</a></li>
+    <li><a href="/ai-workflows" hreflang="en">AI automatizacije (na engleskom)</a></li>
+    <li><a href="/websites" hreflang="en">Sajtovi (na engleskom)</a></li>
+    <li><a href="/freelance" hreflang="en">Freelance (na engleskom)</a></li>
+    <li><a href="/partners" hreflang="en">Partneri (na engleskom)</a></li>
+  </ul></div>
+  <div><h2>Prvo pogledajte</h2><ul>
+    <li><a href="/work" hreflang="en">Radovi (na engleskom)</a></li>
+    <li><a href="/rs/demo">Demo</a></li>
+    <li><a href="/rs/primer-plana">Primer plana</a></li>
     <li><a href="/rs/provera">Provera od 2 minuta</a></li>
+    <li><a href="/rs/vodici">Vodiči</a></li>
+  </ul></div>
+  <div><h2>O meni</h2><ul>
+    <li><a href="/about" hreflang="en">Ko sam ja (na engleskom)</a></li>
+    <li><a href="/rs/poziv">Izaberite termin</a></li>
     <li><a href="/rs/privatnost">Privatnost</a></li>
-  </ul>
+  </ul></div>
 </div></footer>
 </body>
 </html>
