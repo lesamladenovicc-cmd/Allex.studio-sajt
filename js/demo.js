@@ -107,7 +107,7 @@
       d.append(p, el('p', now.why));
       cell('type', W.types[now.type]);
     } else if (at === 2) {
-      d.append(el('p', W.owner[now.type] + '.', 'do'), el('p', W.s3));
+      d.append(el('p', W.owner[now.type] + '.', 'do'));
       if (!now.phone) d.append(el('p', W.s3phone));
       cell('owner', W.owner[now.type]);
     } else if (at === 3) {

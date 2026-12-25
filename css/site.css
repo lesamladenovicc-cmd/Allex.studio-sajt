@@ -467,8 +467,7 @@ html:not(.js) .js-only{display:none}
   h1{font-size:22pt}h2,.sheet h2,.guide h2{font-size:15pt}h3,.sheet h3{font-size:12pt}
   .guide{display:block}
   .guide h2{margin:6mm 0 2mm}
-  .print-part main>*:not(.prints):not(:has(.prints)){display:none}
-  .print-part .guide:has(.prints)>*:not(.prints){display:none}
+  .print-part main :not(.prints):not(:has(.prints)):not(.prints *){display:none}
   .print-part .section,.print-part .page-head{padding:0}
   .stay{display:none}
   .sheet{max-width:none;padding:0}
