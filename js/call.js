@@ -84,7 +84,7 @@
     x.className = 'pill';
     x.setAttribute('aria-pressed', String(on));
     x.append(a);
-    if (b) x.append(document.createElement('br'), b);
+    if (b) x.append(' ', document.createElement('br'), b);
     x.addEventListener('click', act);
     return x;
   };
@@ -109,7 +109,6 @@
     keys.forEach(function (k, i) {
       var p = read(byDay[k][0], zone);
       var b = pill(W.short[p.week], W.chip.replace('{m}', W.monthsShort[p.month - 1]).replace('{d}', p.day), k === day, function () { day = k; draw('d' + i); });
-      b.setAttribute('aria-label', date(p));
       days.append(b);
     });
     $('call-day').textContent = date(read(byDay[day][0], zone));
