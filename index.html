@@ -8,6 +8,9 @@
   <meta name="description"
     content="AI workflow automation for local businesses — chatbots, integrations, and custom agents that cut out busywork. Also building fast, modern websites from $500. No jargon, no hidden costs.">
   <meta name="theme-color" content="#07131C">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&family=Caveat:wght@500;600&display=swap"
     rel="stylesheet">
@@ -230,18 +233,19 @@
       text-decoration: none;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 11px;
     }
 
-    .nav-logo .star {
-      display: inline-block;
-      color: var(--coral);
-      font-size: 18px;
+    .logo-mark {
+      display: block;
+      width: 30px;
+      height: 26px;
+      flex-shrink: 0;
       transition: transform 0.5s var(--ease-pop);
     }
 
-    .nav-logo:hover .star {
-      transform: rotate(180deg) scale(1.2);
+    .nav-logo:hover .logo-mark {
+      transform: translateY(-2px);
     }
 
     .nav-links {
@@ -1842,6 +1846,9 @@
     }
 
     .footer-name {
+      display: flex;
+      align-items: center;
+      gap: 10px;
       font-family: var(--display);
       font-size: 17px;
       font-weight: 700;
@@ -2141,7 +2148,7 @@
 
   <!-- NAV -->
   <nav id="navbar">
-    <a href="#top" class="nav-logo"><span class="star">✦</span>Aleksandar</a>
+    <a href="#top" class="nav-logo"><img class="logo-mark" src="logo.svg" alt="" width="30" height="26">Aleksandar</a>
     <ul class="nav-links">
       <li><a href="#usluge">Services</a></li>
       <li><a href="#galerija">Work</a></li>
@@ -2654,7 +2661,7 @@
 
   <!-- FOOTER -->
   <footer>
-    <div class="footer-name">Aleksandar Mladenović</div>
+    <div class="footer-name"><img class="logo-mark" src="logo.svg" alt="" width="30" height="26">Aleksandar Mladenović</div>
     <div class="footer-copy">© 2026 · allex.website · Made with <span class="heart">♥</span> and too much coffee in
       Belgrade</div>
   </footer>
