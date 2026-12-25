@@ -302,7 +302,7 @@ html:not(.js) .js-only{display:none}
   .shots .tall{width:36%}
   .contact form{padding:26px 20px}
   .line{padding-inline:24px}
-  .ways div{grid-template-columns:70px minmax(0,1fr)}
+  .ways div{grid-template-columns:88px minmax(0,1fr);gap:14px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
