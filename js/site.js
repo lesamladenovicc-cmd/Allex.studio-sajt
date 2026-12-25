@@ -117,28 +117,39 @@
   }
 
   /* Contact form */
+  var T = document.documentElement.lang === 'en' ? {
+    sending: 'Sending',
+    sent: 'Your message is sent. I usually reply the same day.',
+    failed: "Your message didn't go through. Your text is still here, so you can try again. ",
+    link: 'Send it on WhatsApp', hi: 'Hi Alexx, this is ', need: '. I need: '
+  } : {
+    sending: 'Šalje se',
+    sent: 'Poruka je poslata. Obično odgovaram istog dana.',
+    failed: 'Poruka nije poslata. Tekst je i dalje tu, pa možete da pokušate ponovo. ',
+    link: 'Pošaljite je na WhatsApp', hi: 'Zdravo Alexx, ja sam ', need: '. Treba mi: '
+  };
   if (form) {
     var button = form.querySelector('button[type=submit]'), label = button.textContent, status = $('form-status');
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (button.disabled) return;
       button.disabled = true;
-      button.textContent = 'Sending';
+      button.textContent = T.sending;
       status.hidden = true;
       var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 20000);
       fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' }, signal: stop.signal })
         .then(function (r) {
           if (!r.ok) throw new Error('not sent');
           form.reset();
-          status.textContent = 'Your message is sent. I usually reply the same day.';
+          status.textContent = T.sent;
         })
         .catch(function () {
           var f = form.elements, a = document.createElement('a');
-          a.href = WA + encodeURIComponent('Hi Alexx, this is ' + f.name.value.trim() + '. I need: ' + f.need.value.trim() + '. ' + f.message.value.trim());
+          a.href = WA + encodeURIComponent(T.hi + f.name.value.trim() + T.need + f.need.value.trim() + '. ' + f.message.value.trim());
           a.target = '_blank';
           a.rel = 'noopener';
-          a.textContent = 'Send it on WhatsApp';
-          status.textContent = "Your message didn't go through. Your text is still here, so you can try again. ";
+          a.textContent = T.link;
+          status.textContent = T.failed;
           status.appendChild(a);
         })
         .then(function () {
