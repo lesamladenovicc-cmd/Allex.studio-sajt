@@ -20,9 +20,9 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/young-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" type="image/webp" media="(max-width:860px)" imagesrcset="/img/hero-phone-480.webp 480w, /img/hero-phone-800.webp 800w, /img/hero-phone-1200.webp 1200w" imagesizes="100vw">
+  <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" type="image/webp" imagesrcset="/img/hero-480.webp 480w, /img/hero-800.webp 800w, /img/hero-1120.webp 1120w" imagesizes="(max-width:900px) 100vw, 60vw">
   <link rel="stylesheet" href="/css/site.css">
   <script>document.documentElement.className = 'js'</script>
   <script src="/js/site.js" defer></script>
@@ -73,7 +73,7 @@
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 <span class="anchor" id="top"></span>
-<header class="wrap top">
+<header class="top"><div class="wrap top-in">
   <a class="logo" href="/"><img src="/logo.svg" alt="" width="32" height="28">Aleksandar</a>
   <nav class="links" aria-label="Main">
     <a href="/consulting">Consulting</a>
@@ -83,7 +83,7 @@
     <a href="#kontakt">Contact</a>
   </nav>
   <details class="phone-menu">
-    <summary>Menu</summary>
+    <summary><span class="burger"></span><span class="sr">Menu</span></summary>
     <nav aria-label="Main, phone">
       <a href="/consulting">Consulting</a>
       <a href="/ai-workflows">AI workflows</a>
@@ -92,68 +92,87 @@
       <a href="#kontakt">Contact</a>
     </nav>
   </details>
-</header>
+</div></header>
 
 <main id="main">
 <section class="hero">
-  <div class="hero-text">
-    <h1>Take a seat. Tell me what’s slowing you down.</h1>
-    <p>I’m Alexx, an entrepreneur from Belgrade. I give honest advice about AI, build the workflows that take work off your hands, and make websites. Pick what you need, or just ask.</p>
-    <div class="btns">
-      <a class="btn main" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20talk%20about%3A%20" target="_blank" rel="noopener">Message me on WhatsApp</a>
-      <a class="btn" href="#usluge">See how we can work together</a>
+  <div class="hero-photo">
+    <img src="/img/hero-1120.webp" srcset="/img/hero-480.webp 480w, /img/hero-800.webp 800w, /img/hero-1120.webp 1120w" sizes="(max-width:900px) 100vw, 60vw" width="1120" height="1493" alt="Alexx in a dark suit and mirrored sunglasses at a restaurant table at night, next to a warm lamp" fetchpriority="high">
+  </div>
+  <div class="wrap hero-in">
+    <h1>Take a seat. <br>Tell me what’s <span class="wave">slowing you down.</span></h1>
+    <div class="hero-bottom">
+      <p class="hero-desc">I’m Alexx, an entrepreneur from Belgrade. I give honest advice about AI, build the workflows that take work off your hands, and make websites. Pick what you need, or just ask.</p>
+      <div class="hero-act">
+        <p class="price-tag"><span class="hl">$1,000</span></p>
+        <p class="price-sub">AI workflow setup</p>
+        <a class="btn main" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20talk%20about%3A%20" target="_blank" rel="noopener">Message me on WhatsApp</a>
+        <a class="under" href="#usluge">See how we can work together</a>
+      </div>
     </div>
   </div>
-  <figure class="hero-photo">
-    <picture>
-      <source media="(max-width:860px)" type="image/webp" srcset="/img/hero-phone-480.webp 480w, /img/hero-phone-800.webp 800w, /img/hero-phone-1200.webp 1200w" sizes="100vw" width="1200" height="840">
-      <img src="/img/hero-laptop-960.webp" srcset="/img/hero-laptop-640.webp 640w, /img/hero-laptop-960.webp 960w, /img/hero-laptop-1260.webp 1260w" sizes="46vw" width="1260" height="1400" alt="Alexx in a dark suit and mirrored sunglasses at a restaurant table at night, next to a warm lamp" fetchpriority="high">
-    </picture>
-    <figcaption>Got an email signed “Alexx, Brix”? Same person. Brix is my AI consultancy.</figcaption>
-  </figure>
+  <p class="badge"><span>Got an email signed “Alexx, Brix”? Same person. Brix is my AI consultancy.</span></p>
 </section>
 
-<section class="section table" id="usluge" aria-labelledby="menu-title">
-  <div class="wrap table-in">
-    <div class="sheet edge" id="sheet">
-      <div class="sheet-head">
-        <h2 id="menu-title">How we can work together</h2>
-        <p class="js-only">Tick what you need and I’ll write the message for you.</p>
-      </div>
-      <ul>
-          <li class="line">
-            <div class="line-top"><input class="js-only" type="checkbox" id="p-consulting" value="the 3 free findings" data-name="Consulting"><h3><label for="p-consulting">Consulting, by Brix</label></h3><span class="dots"></span><span class="price">Free to start</span></div>
+<div class="strip" aria-hidden="true"><div><ul><li>Consulting by Brix</li><li>AI workflows</li><li>Websites</li><li>Freelance work</li><li>Partners</li><li>Made in Belgrade</li><li>Consulting by Brix</li><li>AI workflows</li><li>Websites</li><li>Freelance work</li><li>Partners</li><li>Made in Belgrade</li><li>Consulting by Brix</li><li>AI workflows</li><li>Websites</li><li>Freelance work</li><li>Partners</li><li>Made in Belgrade</li><li>Consulting by Brix</li><li>AI workflows</li><li>Websites</li><li>Freelance work</li><li>Partners</li><li>Made in Belgrade</li></ul></div></div>
+
+<section class="section" id="usluge" aria-labelledby="menu-title">
+  <div class="wrap">
+    <p class="label">Services</p>
+    <div class="head-row">
+      <h2 id="menu-title">How we can <span class="wave">work together</span></h2>
+      <p class="hand js-only">Tick what you need and I’ll write the message for you.</p>
+    </div>
+    <div class="menu-in">
+    <div id="sheet">
+      <ul class="cards">
+          <li class="line card">
+            <div class="line-top"><span class="icon"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="8"/><path d="M20 20l8 8M11 14h6"/></svg></span><input class="js-only" type="checkbox" id="p-consulting" value="the 3 free findings" data-name="Consulting"></div>
+            <h3><label for="p-consulting">Consulting, by Brix</label></h3>
             <p>I look at how customers reach your business and send you 3 short findings.</p>
+            <p class="price">Free to start</p>
             <a class="more" href="/consulting">More about consulting</a>
           </li>
-          <li class="line">
-            <div class="line-top"><input class="js-only" type="checkbox" id="p-workflow" value="an AI workflow" data-name="AI workflow"><h3><label for="p-workflow">AI workflows</label></h3><span class="dots"></span><span class="price">$1,000</span></div>
+          <li class="line card">
+            <div class="line-top"><span class="icon"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="7" cy="9" r="3.2"/><circle cx="27" cy="9" r="3.2"/><circle cx="17" cy="26" r="3.2"/><path d="M8.7 12 15.3 23.2M25.3 12 18.7 23.2M10.2 9h13.6"/></svg></span><input class="js-only" type="checkbox" id="p-workflow" value="an AI workflow" data-name="AI workflow"></div>
+            <h3><label for="p-workflow">AI workflows</label></h3>
             <p>Chatbots, automatic replies, booking, data entry, and tools that finally talk to each other.</p>
+            <p class="price">$1,000</p>
             <a class="more" href="/ai-workflows">More about AI workflows</a>
           </li>
-          <li class="line" id="ukljuceno">
-            <div class="line-top"><input class="js-only" type="checkbox" id="p-website" value="a website" data-name="Website"><h3><label for="p-website">Websites</label></h3><span class="dots"></span><span class="price">$500</span></div>
+          <li class="line card" id="ukljuceno">
+            <div class="line-top"><span class="icon"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="3" y="6" width="28" height="22" rx="2"/><path d="M3 12h28M7 9h.1M10.5 9h.1"/></svg></span><input class="js-only" type="checkbox" id="p-website" value="a website" data-name="Website"></div>
+            <h3><label for="p-website">Websites</label></h3>
             <p>Up to 7 pages that work on phones. Fixed price, usually done in 5 to 7 days.</p>
+            <p class="price">$500</p>
             <a class="more" href="/websites">More about websites</a>
           </li>
-          <li class="line">
-            <div class="line-top"><input class="js-only" type="checkbox" id="p-care" value="monthly care" data-name="Monthly care"><h3><label for="p-care">Monthly care</label></h3><span class="dots"></span><span class="price">$50 to $100</span></div>
+          <li class="line card">
+            <div class="line-top"><span class="icon"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M22 6a6 6 0 0 0-8.2 7.1L4.5 22.4a2.1 2.1 0 0 0 3 3l9.3-9.3A6 6 0 0 0 24.1 9.9l-3.8 3.8-2.9-2.9 3.8-3.8L22 6Z"/></svg></span><input class="js-only" type="checkbox" id="p-care" value="monthly care" data-name="Monthly care"></div>
+            <h3><label for="p-care">Monthly care</label></h3>
             <p>Text and photo changes, updates and technical help. The price is per month.</p>
+            <p class="price">$50 to $100</p>
             <a class="more" href="/websites#care">More about monthly care</a>
           </li>
-          <li class="line">
-            <div class="line-top"><input class="js-only" type="checkbox" id="p-freelance" value="hiring you for a job" data-name="Freelance work"><h3><label for="p-freelance">Freelance</label></h3><span class="dots"></span><span class="price">Per project</span></div>
+          <li class="line card">
+            <div class="line-top"><span class="icon"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="4" y="11" width="26" height="17" rx="2"/><path d="M12 11V7h10v4M4 18h26"/></svg></span><input class="js-only" type="checkbox" id="p-freelance" value="hiring you for a job" data-name="Freelance work"></div>
+            <h3><label for="p-freelance">Freelance</label></h3>
             <p>Hand me one job or ongoing work. We agree on the price after a free chat.</p>
+            <p class="price">Per project</p>
             <a class="more" href="/freelance">More about freelance work</a>
           </li>
-          <li class="line">
-            <div class="line-top"><input class="js-only" type="checkbox" id="p-partner" value="a partnership" data-name="Partnership"><h3><label for="p-partner">Partners</label></h3><span class="dots"></span><span class="price">Let’s talk</span></div>
+          <li class="line card">
+            <div class="line-top"><span class="icon"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="17" r="8"/><circle cx="22" cy="17" r="8"/></svg></span><input class="js-only" type="checkbox" id="p-partner" value="a partnership" data-name="Partnership"></div>
+            <h3><label for="p-partner">Partners</label></h3>
             <p>I build behind the scenes for agencies, studios and consultants.</p>
+            <p class="price">Let’s talk</p>
             <a class="more" href="/freelance#partners">More about partnering</a>
           </li>
-          <li class="line">
-            <div class="line-top"><input class="js-only" type="checkbox" id="p-else" value="something else I have in mind" data-name="Something else"><h3><label for="p-else">Something else</label></h3><span class="dots"></span><span class="price">Let’s talk</span></div>
+          <li class="line card">
+            <div class="line-top"><span class="icon"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M12 23a9 9 0 1 1 10 0v3H12v-3ZM13.5 30h7"/></svg></span><input class="js-only" type="checkbox" id="p-else" value="something else I have in mind" data-name="Something else"></div>
+            <h3><label for="p-else">Something else</label></h3>
             <p>A joint project, a startup idea, a podcast, a collaboration.</p>
+            <p class="price">Let’s talk</p>
             <a class="more" href="#kontakt">Tell me your idea</a>
           </li>
       </ul>
@@ -168,6 +187,7 @@
         <button class="btn" id="note-send" type="button">Send as a message</button>
       </form>
     </aside>
+    </div>
   </div>
   <div class="bar" id="bar"><a class="words" id="bar-text" href="#note"></a><a class="btn main" id="bar-wa" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20here%27s%20what%20I%20need%3A%20" target="_blank" rel="noopener">Open in WhatsApp</a></div>
 </section>
@@ -175,10 +195,11 @@
 <section class="section" id="galerija" aria-labelledby="work-title">
   <span class="anchor" id="utisci"></span>
   <div class="wrap">
-    <h2 id="work-title">Things I’ve built</h2>
+    <p class="label">Work</p>
+    <h2 id="work-title">Things <span class="wave">I’ve built</span></h2>
     <div class="work-main">
       <div class="shots">
-        <img class="wide" src="/img/leadroom-pipeline-1200.webp" srcset="/img/leadroom-pipeline-700.webp 700w, /img/leadroom-pipeline-1200.webp 1200w" sizes="(max-width:560px) 90vw, (max-width:1020px) 80vw, 48vw" width="1200" height="750" loading="lazy" alt="Leadroom on a laptop: leads in five columns, new, contacted, replied, won and lost">
+        <div class="window card"><img src="/img/leadroom-pipeline-1200.webp" srcset="/img/leadroom-pipeline-700.webp 700w, /img/leadroom-pipeline-1200.webp 1200w" sizes="(max-width:560px) 90vw, (max-width:1020px) 80vw, 48vw" width="1200" height="750" loading="lazy" alt="Leadroom on a laptop: leads in five columns, new, contacted, replied, won and lost"></div>
         <img class="tall" src="/img/leadroom-today.webp" width="400" height="779" loading="lazy" alt="Leadroom on a phone: today's list of who to answer and who to follow up with">
       </div>
       <div class="stack">
@@ -188,7 +209,7 @@
         <p class="small">The names and numbers in these pictures are made up.</p>
       </div>
     </div>
-    <div class="work-small stack">
+    <div class="work-small card stack">
       <h3>This website</h3>
       <p class="tag">My own product</p>
       <p>The old version said “Web Design” and tried to talk to everyone on one page. Now each service has its own page, and the menu above writes your first message for you. I also took out every number I couldn’t prove.</p>
@@ -203,22 +224,23 @@
   </div>
 </section>
 
-<section class="section deep" id="proces" aria-labelledby="how-title">
+<section class="section" id="proces" aria-labelledby="how-title">
   <div class="wrap">
-    <h2 id="how-title">How it works</h2>
+    <h2 id="how-title">How <span class="wave">it works</span></h2>
+    <div class="progress"></div>
     <ol class="steps">
-      <li><h3>We talk for free</h3><p>You tell me what’s slowing you down. I tell you if I can help.</p></li>
-      <li><h3>We agree on scope and price</h3><p>You know what you get and what it costs before I start.</p></li>
-      <li><h3>I build, you look</h3><p>You see it before it goes live. One round of changes is included.</p></li>
-      <li><h3>You launch</h3><p>It goes live when you say yes.</p></li>
+      <li class="card"><h3>We talk for free</h3><p>You tell me what’s slowing you down. I tell you if I can help.</p></li>
+      <li class="card"><h3>We agree on scope and price</h3><p>You know what you get and what it costs before I start.</p></li>
+      <li class="card"><h3>I build, you look</h3><p>You see it before it goes live. One round of changes is included.</p></li>
+      <li class="card"><h3>You launch</h3><p>It goes live when you say yes.</p></li>
     </ol>
   </div>
 </section>
 
 <section class="section" id="poredjenje" aria-labelledby="about-title">
   <span class="anchor" id="brojke"></span>
-  <div class="wrap about">
-    <h2 id="about-title">Who you’d be working with</h2>
+  <div class="wrap split">
+    <div><p class="label">About me</p><h2 id="about-title">Who you’d be <span class="wave">working with</span></h2></div>
     <div class="stack">
       <p>I’m Aleksandar Mladenović, Alexx for short. I’m an entrepreneur from Belgrade, and I study Information Systems at the Faculty of Organizational Sciences, University of Belgrade.</p>
       <p>I run <a href="/consulting">Brix</a>, my AI consultancy for roofing and HVAC firms. I also build AI workflows, websites and small business tools.</p>
@@ -231,15 +253,16 @@
 <section class="section contact" id="kontakt" aria-labelledby="contact-title">
   <div class="wrap contact-in">
     <div>
+      <p class="label">Contact</p>
       <h2 id="contact-title">Tell me what you need</h2>
-      <p class="soft" style="margin:18px 0 28px">An idea, a problem or a question. A short message is enough, and WhatsApp is the fastest way to reach me.</p>
+      <p style="margin:24px 0 30px">An idea, a problem or a question. A short message is enough, and WhatsApp is the fastest way to reach me.</p>
       <a class="btn main" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20talk%20about%3A%20" target="_blank" rel="noopener">Message me on WhatsApp</a>
       <dl class="ways">
         <div><dt>Phone</dt><dd><a href="tel:+381605339990">+381 60 533 9990</a></dd></div>
         <div><dt>Email</dt><dd><span data-mail>lesamladenovicc&#64;gmail.com</span></dd></div>
       </dl>
     </div>
-    <form id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
+    <form class="card" id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
       <h3>Or write it here</h3>
       <input type="hidden" name="_subject" value="New message from allex.website, Home">
       <input type="hidden" name="page" value="Home">
@@ -249,14 +272,16 @@
       <div class="field"><label for="f-need">What do you need?</label><input id="f-need" name="need" type="text" value="" placeholder="Advice, a website, an idea" required></div>
       <div class="field"><label for="f-message">Your message</label><textarea id="f-message" name="message" required></textarea></div>
       <button class="btn" type="submit">Send the message</button>
-      <p class="small">I usually reply the same day.</p>
+      <p class="hand">I usually reply the same day.</p>
       <p class="status" id="form-status" role="status" tabindex="-1" hidden></p>
     </form>
   </div>
 </section>
 
-<footer class="wrap foot">
-  <p>Aleksandar Mladenović, Belgrade, Serbia</p>
+<a class="float" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20talk%20about%3A%20" target="_blank" rel="noopener" aria-label="Message me on WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.02 3C9.4 3 4 8.36 4 15c0 2.29.65 4.44 1.77 6.27L4 29l7.94-1.72A11.9 11.9 0 0 0 16.02 27C22.64 27 28 21.64 28 15S22.64 3 16.02 3Zm6.98 16.87c-.3.84-1.72 1.6-2.38 1.68-.61.08-1.37.11-2.21-.14-.51-.15-1.16-.37-2-.72-3.53-1.52-5.84-5.07-6.02-5.31-.18-.24-1.43-1.9-1.43-3.62s.9-2.57 1.22-2.92c.32-.35.7-.44.93-.44.24 0 .47 0 .68.01.22.01.51-.08.8.61.3.7 1.01 2.42 1.1 2.6.09.18.15.39.03.63-.12.24-.18.39-.36.6-.18.21-.38.47-.54.63-.18.18-.37.38-.16.74.21.36.93 1.53 2 2.48 1.37 1.22 2.53 1.6 2.89 1.78.36.18.57.15.78-.09.21-.24.9-1.05 1.14-1.41.24-.36.48-.3.8-.18.33.12 2.08.98 2.44 1.16.36.18.6.27.68.42.09.15.09.85-.21 1.69Z"/></svg></a>
+
+<footer class="foot"><div class="wrap">
+  <p><img src="/logo.svg" alt="" width="30" height="26">Aleksandar Mladenović, Belgrade, Serbia</p>
   <ul>
     <li><a href="/">Home</a></li>
     <li><a href="/consulting">Consulting</a></li>
@@ -264,6 +289,6 @@
     <li><a href="/websites">Websites</a></li>
     <li><a href="/freelance">Freelance</a></li>
   </ul>
-</footer>
+</div></footer>
 </body>
 </html>

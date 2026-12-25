@@ -20,8 +20,8 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/young-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css">
   <script>document.documentElement.className = 'js'</script>
   <script src="/js/site.js" defer></script>
@@ -59,7 +59,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
-<header class="wrap top">
+<header class="top"><div class="wrap top-in">
   <a class="logo" href="/"><img src="/logo.svg" alt="" width="32" height="28">Aleksandar</a>
   <nav class="links" aria-label="Main">
     <a href="/consulting" aria-current="page">Consulting</a>
@@ -69,7 +69,7 @@
     <a href="#kontakt">Contact</a>
   </nav>
   <details class="phone-menu">
-    <summary>Menu</summary>
+    <summary><span class="burger"></span><span class="sr">Menu</span></summary>
     <nav aria-label="Main, phone">
       <a href="/consulting" aria-current="page">Consulting</a>
       <a href="/ai-workflows">AI workflows</a>
@@ -78,19 +78,19 @@
       <a href="#kontakt">Contact</a>
     </nav>
   </details>
-</header>
+</div></header>
 
 <main id="main">
-<section class="wrap page-head">
-  <h1>Find out what’s costing you customers</h1>
+<section class="page-head"><div class="wrap">
+  <h1>Find out what’s <span class="wave">costing you customers</span></h1>
   <p class="lead">Brix is my AI consultancy for roofing and HVAC firms. I look at how customers reach your business and send you 3 short findings, free. If I find fewer, I say so.</p>
   <div class="btns"><a class="btn main" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%27d%20like%203%20free%20findings%20about%20my%20business.%20It%27s%20called%3A%20" target="_blank" rel="noopener">Get 3 free findings</a></div>
   <p class="soft" lang="sr-Latn" style="margin-top:22px">Možete mi pisati i na srpskom.</p>
-</section>
+</div></section>
 
-<section class="section light" aria-labelledby="ex-title">
+<section class="section" aria-labelledby="ex-title">
   <div class="wrap">
-    <div class="report">
+    <div class="report card">
       <p class="made-up">Made up example. Demo Roofing is not a real firm.</p>
       <h2 id="ex-title">3 findings for Demo Roofing</h2>
       <ol>
@@ -102,7 +102,7 @@
   </div>
 </section>
 
-<section class="section deep" aria-labelledby="for-title">
+<section class="section" aria-labelledby="for-title">
   <div class="wrap split">
     <h2 id="for-title">Who it’s for</h2>
     <div class="stack">
@@ -125,10 +125,11 @@
   </div>
 </section>
 
-<section class="section deep" aria-labelledby="who-title">
+<section class="section" aria-labelledby="who-title">
   <div class="wrap split">
-    <img src="/img/hero-phone-800.webp" srcset="/img/hero-phone-480.webp 480w, /img/hero-phone-800.webp 800w" sizes="(max-width:860px) 90vw, 32vw" width="1200" height="840" loading="lazy" alt="Alexx in a dark suit and mirrored sunglasses, next to a warm lamp">
+    <img src="/img/hero-phone-800.webp" srcset="/img/hero-phone-480.webp 480w, /img/hero-phone-800.webp 800w" class="photo card" sizes="(max-width:900px) 90vw, 38vw" width="1200" height="840" loading="lazy" alt="Alexx in a dark suit and mirrored sunglasses, next to a warm lamp">
     <div class="stack">
+      <p><span class="label" style="margin-bottom:12px">About me</span></p>
       <h2 id="who-title">Who’s behind Brix</h2>
       <p>Me. I’m Aleksandar Mladenović, and I sign my emails “Alexx, Brix”. I’m an entrepreneur from Belgrade and I study Information Systems at the University of Belgrade.</p>
       <p>Brix is new. That’s why the first step is free: you can see how I think before you pay for anything.</p>
@@ -153,15 +154,16 @@
 <section class="section contact" id="kontakt" aria-labelledby="contact-title">
   <div class="wrap contact-in">
     <div>
+      <p class="label">Contact</p>
       <h2 id="contact-title">What’s your business called?</h2>
-      <p class="soft" style="margin:18px 0 28px">Send me the name and I’ll take a look. English or Serbian, both are fine.</p>
+      <p style="margin:24px 0 30px">Send me the name and I’ll take a look. English or Serbian, both are fine.</p>
       <a class="btn main" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%27d%20like%203%20free%20findings%20about%20my%20business.%20It%27s%20called%3A%20" target="_blank" rel="noopener">Get 3 free findings</a>
       <dl class="ways">
         <div><dt>Phone</dt><dd><a href="tel:+381605339990">+381 60 533 9990</a></dd></div>
         <div><dt>Email</dt><dd><span data-mail>lesamladenovicc&#64;gmail.com</span></dd></div>
       </dl>
     </div>
-    <form id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
+    <form class="card" id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
       <h3>Or write it here</h3>
       <input type="hidden" name="_subject" value="New message from allex.website, Consulting">
       <input type="hidden" name="page" value="Consulting">
@@ -171,14 +173,16 @@
       <div class="field"><label for="f-need">What do you need?</label><input id="f-need" name="need" type="text" value="3 free findings" placeholder="Advice, a website, an idea" required></div>
       <div class="field"><label for="f-message">Your message</label><textarea id="f-message" name="message" required></textarea></div>
       <button class="btn" type="submit">Send the message</button>
-      <p class="small">I usually reply the same day.</p>
+      <p class="hand">I usually reply the same day.</p>
       <p class="status" id="form-status" role="status" tabindex="-1" hidden></p>
     </form>
   </div>
 </section>
 
-<footer class="wrap foot">
-  <p>Aleksandar Mladenović, Belgrade, Serbia</p>
+<a class="float" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%27d%20like%203%20free%20findings%20about%20my%20business.%20It%27s%20called%3A%20" target="_blank" rel="noopener" aria-label="Message me on WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.02 3C9.4 3 4 8.36 4 15c0 2.29.65 4.44 1.77 6.27L4 29l7.94-1.72A11.9 11.9 0 0 0 16.02 27C22.64 27 28 21.64 28 15S22.64 3 16.02 3Zm6.98 16.87c-.3.84-1.72 1.6-2.38 1.68-.61.08-1.37.11-2.21-.14-.51-.15-1.16-.37-2-.72-3.53-1.52-5.84-5.07-6.02-5.31-.18-.24-1.43-1.9-1.43-3.62s.9-2.57 1.22-2.92c.32-.35.7-.44.93-.44.24 0 .47 0 .68.01.22.01.51-.08.8.61.3.7 1.01 2.42 1.1 2.6.09.18.15.39.03.63-.12.24-.18.39-.36.6-.18.21-.38.47-.54.63-.18.18-.37.38-.16.74.21.36.93 1.53 2 2.48 1.37 1.22 2.53 1.6 2.89 1.78.36.18.57.15.78-.09.21-.24.9-1.05 1.14-1.41.24-.36.48-.3.8-.18.33.12 2.08.98 2.44 1.16.36.18.6.27.68.42.09.15.09.85-.21 1.69Z"/></svg></a>
+
+<footer class="foot"><div class="wrap">
+  <p><img src="/logo.svg" alt="" width="30" height="26">Aleksandar Mladenović, Belgrade, Serbia</p>
   <ul>
     <li><a href="/">Home</a></li>
     <li><a href="/consulting">Consulting</a></li>
@@ -186,6 +190,6 @@
     <li><a href="/websites">Websites</a></li>
     <li><a href="/freelance">Freelance</a></li>
   </ul>
-</footer>
+</div></footer>
 </body>
 </html>

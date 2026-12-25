@@ -11,15 +11,40 @@
     el.replaceWith(a);
   });
 
-  /* Phone menu: close with Escape, a click outside or a choice */
+  /* Phone menu: close with Escape, a choice, or when focus moves on */
   var menu = document.querySelector('.phone-menu');
   if (menu) {
-    document.addEventListener('click', function (e) {
-      if (menu.open && (!menu.contains(e.target) || e.target.closest('a'))) menu.open = false;
-    });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) menu.open = false; });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
     });
+    document.addEventListener('focusin', function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  }
+
+  /* Header gets a background after a little scrolling */
+  var header = document.querySelector('.top');
+  var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 40); };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  if ('IntersectionObserver' in window) {
+    /* Round WhatsApp button: hidden where another WhatsApp button is already on the screen */
+    var round = document.querySelector('.float'), busy = new Set();
+    var watch = new IntersectionObserver(function (list) {
+      list.forEach(function (e) { busy[e.isIntersecting ? 'add' : 'delete'](e.target); });
+      round.classList.toggle('on', busy.size === 0);
+    }, { rootMargin: '-100px 0px 0px 0px' });
+    document.querySelectorAll('.hero, .page-head, #usluge, #kontakt').forEach(function (el) { watch.observe(el); });
+
+    /* Gentle fade in, only for things that start below the screen */
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var fade = new IntersectionObserver(function (list) {
+        list.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('seen'); fade.unobserve(e.target); } });
+      }, { rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('main .card, main .section h2, main .stack, main .rows, main .ticks, .contact-in > *').forEach(function (el) {
+        if (el.getBoundingClientRect().top > window.innerHeight && !el.closest('.fade')) { el.classList.add('fade'); fade.observe(el); }
+      });
+    }
   }
 
   var form = $('contact-form');

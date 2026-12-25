@@ -20,8 +20,8 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/young-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css">
   <script>document.documentElement.className = 'js'</script>
   <script src="/js/site.js" defer></script>
@@ -45,7 +45,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
-<header class="wrap top">
+<header class="top"><div class="wrap top-in">
   <a class="logo" href="/"><img src="/logo.svg" alt="" width="32" height="28">Aleksandar</a>
   <nav class="links" aria-label="Main">
     <a href="/consulting">Consulting</a>
@@ -55,7 +55,7 @@
     <a href="#kontakt">Contact</a>
   </nav>
   <details class="phone-menu">
-    <summary>Menu</summary>
+    <summary><span class="burger"></span><span class="sr">Menu</span></summary>
     <nav aria-label="Main, phone">
       <a href="/consulting">Consulting</a>
       <a href="/ai-workflows">AI workflows</a>
@@ -64,16 +64,16 @@
       <a href="#kontakt">Contact</a>
     </nav>
   </details>
-</header>
+</div></header>
 
 <main id="main">
-<section class="wrap page-head">
-  <h1>Got a job for me?</h1>
+<section class="page-head"><div class="wrap">
+  <h1>Got a <span class="wave">job for me?</span></h1>
   <p class="lead">Hire me for one job or for ongoing work. We have a free chat, then you get a price for the whole project.</p>
   <div class="btns"><a class="btn main" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%20have%20a%20job%20for%20you.%20Here%27s%20what%20it%20is%3A%20" target="_blank" rel="noopener">Describe the job</a></div>
-</section>
+</div></section>
 
-<section class="section deep" aria-labelledby="jobs-title">
+<section class="section" aria-labelledby="jobs-title">
   <div class="wrap split">
     <h2 id="jobs-title">Jobs you can hand me</h2>
     <ul class="rows">
@@ -99,7 +99,7 @@
   </div>
 </section>
 
-<section class="section light" id="partners" aria-labelledby="partners-title">
+<section class="section" id="partners" aria-labelledby="partners-title">
   <div class="wrap split">
     <div>
       <h2 id="partners-title">For agencies, web studios and consultants</h2>
@@ -118,15 +118,16 @@
 <section class="section contact" id="kontakt" aria-labelledby="contact-title">
   <div class="wrap contact-in">
     <div>
+      <p class="label">Contact</p>
       <h2 id="contact-title">What’s the job?</h2>
-      <p class="soft" style="margin:18px 0 28px">What you need, by when, and what you have so far. If you’re an agency or a studio, tell me about your team.</p>
+      <p style="margin:24px 0 30px">What you need, by when, and what you have so far. If you’re an agency or a studio, tell me about your team.</p>
       <a class="btn main" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%20have%20a%20job%20for%20you.%20Here%27s%20what%20it%20is%3A%20" target="_blank" rel="noopener">Describe the job</a>
       <dl class="ways">
         <div><dt>Phone</dt><dd><a href="tel:+381605339990">+381 60 533 9990</a></dd></div>
         <div><dt>Email</dt><dd><span data-mail>lesamladenovicc&#64;gmail.com</span></dd></div>
       </dl>
     </div>
-    <form id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
+    <form class="card" id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
       <h3>Or write it here</h3>
       <input type="hidden" name="_subject" value="New message from allex.website, Freelance and partners">
       <input type="hidden" name="page" value="Freelance and partners">
@@ -136,14 +137,16 @@
       <div class="field"><label for="f-need">What do you need?</label><input id="f-need" name="need" type="text" value="Freelance work" placeholder="Advice, a website, an idea" required></div>
       <div class="field"><label for="f-message">Your message</label><textarea id="f-message" name="message" required></textarea></div>
       <button class="btn" type="submit">Send the message</button>
-      <p class="small">I usually reply the same day.</p>
+      <p class="hand">I usually reply the same day.</p>
       <p class="status" id="form-status" role="status" tabindex="-1" hidden></p>
     </form>
   </div>
 </section>
 
-<footer class="wrap foot">
-  <p>Aleksandar Mladenović, Belgrade, Serbia</p>
+<a class="float" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%20have%20a%20job%20for%20you.%20Here%27s%20what%20it%20is%3A%20" target="_blank" rel="noopener" aria-label="Message me on WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.02 3C9.4 3 4 8.36 4 15c0 2.29.65 4.44 1.77 6.27L4 29l7.94-1.72A11.9 11.9 0 0 0 16.02 27C22.64 27 28 21.64 28 15S22.64 3 16.02 3Zm6.98 16.87c-.3.84-1.72 1.6-2.38 1.68-.61.08-1.37.11-2.21-.14-.51-.15-1.16-.37-2-.72-3.53-1.52-5.84-5.07-6.02-5.31-.18-.24-1.43-1.9-1.43-3.62s.9-2.57 1.22-2.92c.32-.35.7-.44.93-.44.24 0 .47 0 .68.01.22.01.51-.08.8.61.3.7 1.01 2.42 1.1 2.6.09.18.15.39.03.63-.12.24-.18.39-.36.6-.18.21-.38.47-.54.63-.18.18-.37.38-.16.74.21.36.93 1.53 2 2.48 1.37 1.22 2.53 1.6 2.89 1.78.36.18.57.15.78-.09.21-.24.9-1.05 1.14-1.41.24-.36.48-.3.8-.18.33.12 2.08.98 2.44 1.16.36.18.6.27.68.42.09.15.09.85-.21 1.69Z"/></svg></a>
+
+<footer class="foot"><div class="wrap">
+  <p><img src="/logo.svg" alt="" width="30" height="26">Aleksandar Mladenović, Belgrade, Serbia</p>
   <ul>
     <li><a href="/">Home</a></li>
     <li><a href="/consulting">Consulting</a></li>
@@ -151,6 +154,6 @@
     <li><a href="/websites">Websites</a></li>
     <li><a href="/freelance">Freelance</a></li>
   </ul>
-</footer>
+</div></footer>
 </body>
 </html>
