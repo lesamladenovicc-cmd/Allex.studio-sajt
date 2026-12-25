@@ -37,7 +37,7 @@
     var list = asked(), first = at < 0, q = first ? { q: W.site, hint: '' } : items[list[at]];
     var chosen = first ? site : answers[list[at]];
     step.textContent = '';
-    step.appendChild(el('p', first ? W.first : W.of.replace('{n}', at + 1).replace('{t}', list.length), 'count'));
+    if (!first) step.appendChild(el('p', W.of.replace('{n}', at + 1).replace('{t}', list.length), 'count'));
     var h = el('h2', q.q);
     h.id = 'check-q';
     h.tabIndex = -1;

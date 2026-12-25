@@ -28,40 +28,89 @@
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script src="/_vercel/insights/script.js" defer></script>
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Business websites",
-  "serviceType": "Web design",
-  "url": "https://allex.website/websites",
-  "description": "A website with up to 7 pages for a fixed price, and optional monthly care.",
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Website, up to 7 pages",
-      "price": "500",
-      "priceCurrency": "USD"
-    },
-    {
-      "@type": "Offer",
-      "name": "Monthly care",
-      "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "minPrice": "50",
-        "maxPrice": "100",
-        "priceCurrency": "USD",
-        "unitText": "month"
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Business websites",
+    "serviceType": "Web design",
+    "url": "https://allex.website/websites",
+    "description": "A website with up to 7 pages for a fixed price, and optional monthly care.",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Website, up to 7 pages",
+        "price": "500",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "Monthly care",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": "50",
+          "maxPrice": "100",
+          "priceCurrency": "USD",
+          "unitText": "month"
+        }
       }
+    ],
+    "provider": {
+      "@type": "Person",
+      "@id": "https://allex.website/#alexx",
+      "name": "Aleksandar Mladenović",
+      "alternateName": "Alexx",
+      "url": "https://allex.website/about"
     }
-  ],
-  "provider": {
-    "@type": "Person",
-    "@id": "https://allex.website/#alexx",
-    "name": "Aleksandar Mladenović",
-    "alternateName": "Alexx",
-    "url": "https://allex.website/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "en",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What if I don’t have texts or photos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "That’s fine for a start. On our free call you tell me what you do and where, and we agree on what each page needs before you pay anything."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if I don’t like it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You see the site before it goes live, and one round of changes is included. The second payment, $350, is due only when you approve the site."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I change things later?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The first 30 days of support are free. After that you can take monthly care for $50 to $100 a month, and I make the changes for you. It’s optional."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What costs extra?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The domain, about $12 a year, and monthly care if you want it. If you need something that isn’t on the list above, we agree on the price before I start."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I pay?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Through Payoneer, in two parts: $150 to start and $350 when you approve the site."
+        }
+      }
+    ]
   }
-}
+]
   </script>
 </head>
 <body>
@@ -73,6 +122,8 @@
     <a href="/ai-workflows">AI workflows</a>
     <a href="/websites" aria-current="page">Websites</a>
     <a href="/freelance">Freelance</a>
+    <a href="/work">Work</a>
+    <a href="/about">About</a>
     <a href="#kontakt">Contact</a>
   </nav>
   <details class="phone-menu">
@@ -82,6 +133,8 @@
       <a href="/ai-workflows">AI workflows</a>
       <a href="/websites" aria-current="page">Websites</a>
       <a href="/freelance">Freelance</a>
+      <a href="/work">Work</a>
+      <a href="/about">About</a>
       <a href="#kontakt">Contact</a>
     </nav>
   </details>
@@ -122,13 +175,41 @@
   </div>
 </section>
 
+<section class="section" aria-labelledby="built-title">
+  <div class="wrap split">
+    <div class="stack">
+      <h2 id="built-title">See what I’ve built</h2>
+      <p class="tag">My own product</p>
+      <p>This website, before and now. Each service got its own page, and it’s easier to write to me.</p>
+      <p><a class="under" href="/work">See my work</a></p>
+    </div>
+    <div class="pair">
+        <figure><img class="card" src="/img/site-before.webp" width="600" height="1200" loading="lazy" alt="The old first screen on a phone, with the headline: Your business deserves workflows that actually work"><figcaption>Before</figcaption></figure>
+        <figure><img class="card" src="/img/site-now.webp" width="600" height="1200" loading="lazy" alt="The new first screen on a phone, with the headline: Take a seat. Tell me what's slowing you down"><figcaption>Now</figcaption></figure>
+      </div>
+  </div>
+</section>
+
 <section class="section" aria-labelledby="go-title">
   <div class="wrap split">
-    <div><p class="label">How it works</p><h2 id="go-title">How it goes</h2></div>
+    <h2 id="go-title">How it goes</h2>
     <div class="stack">
       <p>We talk for free and agree on what the site needs. You pay $150 and I start.</p>
       <p>You see the site before it goes live, with one round of changes included. When you approve it, you pay the other $350 and we launch.</p>
     </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="need-title">
+  <div class="wrap split">
+    <h2 id="need-title">What I need from you</h2>
+    <ul class="ticks">
+      <li>Your logo, if you have one</li>
+      <li>A few photos</li>
+      <li>What you do and where you work</li>
+      <li>Your phone number and hours</li>
+      <li>Examples of sites you like</li>
+    </ul>
   </div>
 </section>
 
@@ -142,6 +223,19 @@
       <p>After launch you can leave the site to me: text and photo changes, updates and technical help. The price depends on how much there is to do, and we agree on it first.</p>
       <p>It’s optional. The first 30 days of support are free with every website.</p>
       <p><a href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%27d%20like%20monthly%20care%20for%20my%20website.%20The%20address%20is%3A%20" target="_blank" rel="noopener" class="under">Ask about monthly care</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="qa-title">
+  <div class="wrap split">
+    <h2 id="qa-title">Questions and answers</h2>
+    <div class="rows">
+      <div><h3>What if I don’t have texts or photos?</h3><p>That’s fine for a start. On our free call you tell me what you do and where, and we agree on what each page needs before you pay anything.</p></div>
+      <div><h3>What happens if I don’t like it?</h3><p>You see the site before it goes live, and one round of changes is included. The second payment, $350, is due only when you approve the site.</p></div>
+      <div><h3>Can I change things later?</h3><p>Yes. The first 30 days of support are free. After that you can take monthly care for $50 to $100 a month, and I make the changes for you. It’s optional.</p></div>
+      <div><h3>What costs extra?</h3><p>The domain, about $12 a year, and monthly care if you want it. If you need something that isn’t on the list above, we agree on the price before I start.</p></div>
+      <div><h3>How do I pay?</h3><p>Through Payoneer, in two parts: $150 to start and $350 when you approve the site.</p></div>
     </div>
   </div>
 </section>
@@ -160,20 +254,22 @@
         <div><dt>Email</dt><dd><span data-mail>Use the form or WhatsApp instead</span></dd></div>
       </dl>
     </div>
+    <div>
+    <div class="next"><h3>What happens next</h3><ul class="ticks"><li>I read your message myself.</li><li>I usually reply the same day.</li><li>I tell you if I can help and what the next step is.</li></ul></div>
     <form class="card" id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
       <h3>Or write it here</h3>
       <input type="hidden" name="_subject" value="New message from allex.website, Websites">
       <input type="hidden" name="page" value="Websites">
       <div class="trap" aria-hidden="true"><label for="f-trap">Leave this empty</label><input id="f-trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
       <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-      <div class="field"><label for="f-contact">Phone or email</label><input id="f-contact" name="contact" type="text" placeholder="+1 555 010 0199 or you@company.com" required></div>
+      <div class="field"><label for="f-contact">Phone or email</label><input id="f-contact" name="contact" type="text" placeholder="+1 555 010 0199" required></div>
       <div class="field"><label for="f-need">What do you need?</label><input id="f-need" name="need" type="text" value="Website" placeholder="Advice, a website, an idea" required></div>
       <div class="field"><label for="f-message">Your message</label><textarea id="f-message" name="message" required></textarea></div>
       <button class="btn" type="submit">Send the message</button>
-      <p class="hand">I usually reply the same day.</p>
       <p class="only">I use this only to answer you. <a href="/privacy">Privacy</a></p>
       <p class="status" id="form-status" role="status" tabindex="-1" hidden></p>
     </form>
+    </div>
   </div>
 </section>
 
@@ -187,6 +283,8 @@
     <li><a href="/ai-workflows">AI workflows</a></li>
     <li><a href="/websites">Websites</a></li>
     <li><a href="/freelance">Freelance</a></li>
+    <li><a href="/work">Work</a></li>
+    <li><a href="/about">About</a></li>
     <li><a href="/check">2 minute check</a></li>
     <li><a href="/privacy">Privacy</a></li>
   </ul>

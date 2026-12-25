@@ -28,21 +28,54 @@
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script src="/_vercel/insights/script.js" defer></script>
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Freelance work and partnerships",
-  "serviceType": "Freelance web and automation work",
-  "url": "https://allex.website/freelance",
-  "description": "Landing pages, website fixes, automations, chatbots, Google Sheets trackers, simple CRMs and small web apps, priced per project.",
-  "provider": {
-    "@type": "Person",
-    "@id": "https://allex.website/#alexx",
-    "name": "Aleksandar Mladenović",
-    "alternateName": "Alexx",
-    "url": "https://allex.website/"
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Freelance work and partnerships",
+    "serviceType": "Freelance web and automation work",
+    "url": "https://allex.website/freelance",
+    "description": "Landing pages, website fixes, automations, chatbots, Google Sheets trackers, simple CRMs and small web apps, priced per project.",
+    "provider": {
+      "@type": "Person",
+      "@id": "https://allex.website/#alexx",
+      "name": "Aleksandar Mladenović",
+      "alternateName": "Alexx",
+      "url": "https://allex.website/about"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "en",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do you set the price?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We have a free chat and agree on the scope. Then you get one price for the whole project, before I start."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you work with my team or my agency?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. I can build behind the scenes, or you introduce me and I work with your client directly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can the work go out under our name?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. For partners, the work can go out under your name."
+        }
+      }
+    ]
   }
-}
+]
   </script>
 </head>
 <body>
@@ -54,6 +87,8 @@
     <a href="/ai-workflows">AI workflows</a>
     <a href="/websites">Websites</a>
     <a href="/freelance" aria-current="page">Freelance</a>
+    <a href="/work">Work</a>
+    <a href="/about">About</a>
     <a href="#kontakt">Contact</a>
   </nav>
   <details class="phone-menu">
@@ -63,6 +98,8 @@
       <a href="/ai-workflows">AI workflows</a>
       <a href="/websites">Websites</a>
       <a href="/freelance" aria-current="page">Freelance</a>
+      <a href="/work">Work</a>
+      <a href="/about">About</a>
       <a href="#kontakt">Contact</a>
     </nav>
   </details>
@@ -84,7 +121,7 @@
       <li><h3>An automation</h3></li>
       <li><h3>A chatbot</h3></li>
       <li><h3>A Google Sheets tracker or dashboard</h3></li>
-      <li><h3>A simple CRM</h3><p>I built <a href="/#galerija">my own</a> and use it every day.</p></li>
+      <li><h3>A simple CRM</h3><p>I built <a href="/work#leadroom">my own</a> and use it every day.</p></li>
       <li><h3>A small web app</h3></li>
     </ul>
   </div>
@@ -115,6 +152,17 @@
     </div>
   </div>
 </section>
+
+<section class="section" aria-labelledby="qa-title">
+  <div class="wrap split">
+    <h2 id="qa-title">Questions and answers</h2>
+    <div class="rows">
+      <div><h3>How do you set the price?</h3><p>We have a free chat and agree on the scope. Then you get one price for the whole project, before I start.</p></div>
+      <div><h3>Can you work with my team or my agency?</h3><p>Yes. I can build behind the scenes, or you introduce me and I work with your client directly.</p></div>
+      <div><h3>Can the work go out under our name?</h3><p>Yes. For partners, the work can go out under your name.</p></div>
+    </div>
+  </div>
+</section>
 </main>
 
 <section class="section contact" id="kontakt" aria-labelledby="contact-title">
@@ -130,20 +178,22 @@
         <div><dt>Email</dt><dd><span data-mail>Use the form or WhatsApp instead</span></dd></div>
       </dl>
     </div>
+    <div>
+    <div class="next"><h3>What happens next</h3><ul class="ticks"><li>I read your message myself.</li><li>I usually reply the same day.</li><li>I tell you if I can help and what the next step is.</li></ul></div>
     <form class="card" id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
       <h3>Or write it here</h3>
       <input type="hidden" name="_subject" value="New message from allex.website, Freelance and partners">
       <input type="hidden" name="page" value="Freelance and partners">
       <div class="trap" aria-hidden="true"><label for="f-trap">Leave this empty</label><input id="f-trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
       <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-      <div class="field"><label for="f-contact">Phone or email</label><input id="f-contact" name="contact" type="text" placeholder="+1 555 010 0199 or you@company.com" required></div>
+      <div class="field"><label for="f-contact">Phone or email</label><input id="f-contact" name="contact" type="text" placeholder="+1 555 010 0199" required></div>
       <div class="field"><label for="f-need">What do you need?</label><input id="f-need" name="need" type="text" value="Freelance work" placeholder="Advice, a website, an idea" required></div>
       <div class="field"><label for="f-message">Your message</label><textarea id="f-message" name="message" required></textarea></div>
       <button class="btn" type="submit">Send the message</button>
-      <p class="hand">I usually reply the same day.</p>
       <p class="only">I use this only to answer you. <a href="/privacy">Privacy</a></p>
       <p class="status" id="form-status" role="status" tabindex="-1" hidden></p>
     </form>
+    </div>
   </div>
 </section>
 
@@ -157,6 +207,8 @@
     <li><a href="/ai-workflows">AI workflows</a></li>
     <li><a href="/websites">Websites</a></li>
     <li><a href="/freelance">Freelance</a></li>
+    <li><a href="/work">Work</a></li>
+    <li><a href="/about">About</a></li>
     <li><a href="/check">2 minute check</a></li>
     <li><a href="/privacy">Privacy</a></li>
   </ul>

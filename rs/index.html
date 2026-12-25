@@ -31,29 +31,78 @@
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script src="/_vercel/insights/script.js" defer></script>
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "AI konsalting, Brix",
-  "serviceType": "AI konsalting",
-  "url": "https://allex.website/rs",
-  "brand": {
-    "@type": "Brand",
-    "name": "Brix"
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "AI konsalting, Brix",
+    "serviceType": "AI konsalting",
+    "url": "https://allex.website/rs",
+    "brand": {
+      "@type": "Brand",
+      "name": "Brix"
+    },
+    "audience": {
+      "@type": "BusinessAudience",
+      "audienceType": "Firme za krovove, grejanje i klimatizaciju"
+    },
+    "description": "3 kratka zapažanja o tome kako klijenti dolaze do firme, besplatno. Posle toga je dostupna AI provera koja se plaća.",
+    "provider": {
+      "@type": "Person",
+      "@id": "https://allex.website/#alexx",
+      "name": "Aleksandar Mladenović",
+      "alternateName": "Alexx",
+      "url": "https://allex.website/about"
+    }
   },
-  "audience": {
-    "@type": "BusinessAudience",
-    "audienceType": "Firme za krovove, grejanje i klimatizaciju"
-  },
-  "description": "3 kratka zapažanja o tome kako klijenti dolaze do firme, besplatno. Posle toga je dostupna AI provera koja se plaća.",
-  "provider": {
-    "@type": "Person",
-    "@id": "https://allex.website/#alexx",
-    "name": "Aleksandar Mladenović",
-    "alternateName": "Alexx",
-    "url": "https://allex.website/"
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "sr-Latn",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Da li su zapažanja stvarno besplatna?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Da. Dobijate ih napismeno i možete da ih iskoristite i bez mene."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Šta ako ništa ne nađete?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Onda vam to i kažem. Neću od jednog zapažanja praviti tri."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Da li posle moram da platim AI proveru?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ne. Ako su vam zapažanja dovoljna, tu stajemo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Da li ćete mi za sve predložiti AI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ne. U planu piše i šta ne treba dirati."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Možete li da napravite ono što plan predloži?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Da, ako to želite. Prvo se dogovorimo o obimu posla i ceni. Pogledajte AI automatizacije i sajtove (stranice su na engleskom)."
+        }
+      }
+    ]
   }
-}
+]
   </script>
 </head>
 <body>
@@ -65,6 +114,8 @@
     <a href="/ai-workflows" hreflang="en">AI automatizacije</a>
     <a href="/websites" hreflang="en">Sajtovi</a>
     <a href="/freelance" hreflang="en">Freelance</a>
+    <a href="/work" hreflang="en">Radovi</a>
+    <a href="/about" hreflang="en">O meni</a>
     <a href="#kontakt">Kontakt</a>
   </nav>
   <details class="phone-menu">
@@ -74,6 +125,8 @@
       <a href="/ai-workflows" hreflang="en">AI automatizacije</a>
       <a href="/websites" hreflang="en">Sajtovi</a>
       <a href="/freelance" hreflang="en">Freelance</a>
+      <a href="/work" hreflang="en">Radovi</a>
+      <a href="/about" hreflang="en">O meni</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
   </details>
@@ -130,7 +183,7 @@
     <div class="stack">
       <p><span class="label" style="margin-bottom:12px">O meni</span></p>
       <h2 id="who-title">Ko stoji iza Brixa</h2>
-      <p>Ja. Zovem se Aleksandar Mladenović, a mejlove potpisujem sa „Alexx, Brix“. Bavim se preduzetništvom u Beogradu i studiram Informacione sisteme na Univerzitetu u Beogradu.</p>
+      <p>Ja. Zovem se <a href="/about" hreflang="en">Aleksandar Mladenović</a>, a mejlove potpisujem sa „Alexx, Brix“. Bavim se preduzetništvom u Beogradu i studiram Informacione sisteme na Univerzitetu u Beogradu.</p>
       <p>Brix je nov. Zato je prvi korak besplatan: vidite kako razmišljam pre nego što bilo šta platite.</p>
     </div>
   </div>
@@ -163,20 +216,22 @@
         <div><dt>Mejl</dt><dd><span data-mail>Pišite preko formulara ili na WhatsApp</span></dd></div>
       </dl>
     </div>
+    <div>
+    <div class="next"><h3>Šta je sledeće</h3><ul class="ticks"><li>Vašu poruku čitam lično.</li><li>Obično odgovaram istog dana.</li><li>Kažem vam da li mogu da pomognem i šta je sledeći korak.</li></ul></div>
     <form class="card" id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
       <h3>Ili pišite ovde</h3>
       <input type="hidden" name="_subject" value="New message from allex.website, Serbian page">
       <input type="hidden" name="page" value="Serbian page">
       <div class="trap" aria-hidden="true"><label for="f-trap">Ostavite prazno</label><input id="f-trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
       <div class="field"><label for="f-name">Vaše ime</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-      <div class="field"><label for="f-contact">Telefon ili mejl</label><input id="f-contact" name="contact" type="text" placeholder="+381 60 000 0000 ili vi@firma.rs" required></div>
+      <div class="field"><label for="f-contact">Telefon ili mejl</label><input id="f-contact" name="contact" type="text" placeholder="+381 60 000 0000" required></div>
       <div class="field"><label for="f-need">Šta vam treba?</label><input id="f-need" name="need" type="text" value="3 besplatna zapažanja" placeholder="Savet, sajt, ideja" required></div>
       <div class="field"><label for="f-message">Vaša poruka</label><textarea id="f-message" name="message" required></textarea></div>
       <button class="btn" type="submit">Pošaljite poruku</button>
-      <p class="hand">Obično odgovaram istog dana.</p>
       <p class="only">Koristim ovo samo da odgovorim na vašu poruku. <a href="/rs/privatnost">Privatnost</a></p>
       <p class="status" id="form-status" role="status" tabindex="-1" hidden></p>
     </form>
+    </div>
   </div>
 </section>
 
@@ -190,6 +245,8 @@
     <li><a href="/ai-workflows" hreflang="en">AI automatizacije</a></li>
     <li><a href="/websites" hreflang="en">Sajtovi</a></li>
     <li><a href="/freelance" hreflang="en">Freelance</a></li>
+    <li><a href="/work" hreflang="en">Radovi</a></li>
+    <li><a href="/about" hreflang="en">O meni</a></li>
     <li><a href="/rs/provera">Provera od 2 minuta</a></li>
     <li><a href="/rs/privatnost">Privatnost</a></li>
   </ul>

@@ -116,15 +116,25 @@
     update();
   }
 
+  /* Copy buttons */
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.setAttribute('aria-live', 'polite');
+    b.addEventListener('click', function () {
+      var from = $(b.dataset.copy), done = function (t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copy'; }, 2500); };
+      var select = function () { window.getSelection().selectAllChildren(from); done('Selected, now copy it'); };
+      if (navigator.clipboard) navigator.clipboard.writeText(from.textContent).then(function () { done('Copied'); }, select); else select();
+    });
+  });
+
   /* Contact form */
   var T = document.documentElement.lang === 'en' ? {
     sending: 'Sending',
-    sent: 'Your message is sent. I usually reply the same day.',
+    sent: "Your message is sent. I usually reply the same day. If it's urgent, ", urgent: 'write to me on WhatsApp',
     failed: "Your message didn't go through. Your text is still here, so you can try again. ",
     link: 'Send it on WhatsApp', hi: 'Hi Alexx, this is ', need: '. I need: '
   } : {
     sending: 'Šalje se',
-    sent: 'Poruka je poslata. Obično odgovaram istog dana.',
+    sent: 'Poruka je poslata. Obično odgovaram istog dana. Ako je hitno, ', urgent: 'pišite mi na WhatsApp',
     failed: 'Poruka nije poslata. Tekst je i dalje tu, pa možete da pokušate ponovo. ',
     link: 'Pošaljite je na WhatsApp', hi: 'Zdravo Alexx, ja sam ', need: '. Treba mi: '
   };
@@ -141,7 +151,13 @@
         .then(function (r) {
           if (!r.ok) throw new Error('not sent');
           form.reset();
+          var w = document.createElement('a');
+          w.href = document.querySelector('.float').href;
+          w.target = '_blank';
+          w.rel = 'noopener';
+          w.textContent = T.urgent;
           status.textContent = T.sent;
+          status.append(w, '.');
         })
         .catch(function () {
           var f = form.elements, a = document.createElement('a');

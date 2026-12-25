@@ -28,27 +28,76 @@
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script src="/_vercel/insights/script.js" defer></script>
   <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "AI workflows",
-  "serviceType": "Business automation",
-  "url": "https://allex.website/ai-workflows",
-  "description": "Chatbots, automatic replies, booking, data entry and connecting existing tools.",
-  "offers": {
-    "@type": "Offer",
-    "name": "AI workflow setup",
-    "price": "1000",
-    "priceCurrency": "USD"
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "AI workflows",
+    "serviceType": "Business automation",
+    "url": "https://allex.website/ai-workflows",
+    "description": "Chatbots, automatic replies, booking, data entry and connecting existing tools.",
+    "offers": {
+      "@type": "Offer",
+      "name": "AI workflow setup",
+      "price": "1000",
+      "priceCurrency": "USD"
+    },
+    "provider": {
+      "@type": "Person",
+      "@id": "https://allex.website/#alexx",
+      "name": "Aleksandar Mladenović",
+      "alternateName": "Alexx",
+      "url": "https://allex.website/about"
+    }
   },
-  "provider": {
-    "@type": "Person",
-    "@id": "https://allex.website/#alexx",
-    "name": "Aleksandar Mladenović",
-    "alternateName": "Alexx",
-    "url": "https://allex.website/"
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "en",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do I have to change the tools I use?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. I connect the tools you already use. If you need a new one, we talk about it before I start."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if AI gets something wrong?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "When the chatbot doesn’t know, it passes the question to a person. A person can always check what goes out."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will I pay other monthly costs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Only if a tool you need has its own cost. We talk about that before I start."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is $1,000 the whole price?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It covers the setup: the scope we agree on, building it, connecting it to your tools and one round of changes. Tools with their own cost and a website are separate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if my task isn’t worth automating?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Then I tell you so. The first talk is free, so you haven’t paid anything."
+        }
+      }
+    ]
   }
-}
+]
   </script>
 </head>
 <body>
@@ -60,6 +109,8 @@
     <a href="/ai-workflows" aria-current="page">AI workflows</a>
     <a href="/websites">Websites</a>
     <a href="/freelance">Freelance</a>
+    <a href="/work">Work</a>
+    <a href="/about">About</a>
     <a href="#kontakt">Contact</a>
   </nav>
   <details class="phone-menu">
@@ -69,6 +120,8 @@
       <a href="/ai-workflows" aria-current="page">AI workflows</a>
       <a href="/websites">Websites</a>
       <a href="/freelance">Freelance</a>
+      <a href="/work">Work</a>
+      <a href="/about">About</a>
       <a href="#kontakt">Contact</a>
     </nav>
   </details>
@@ -115,6 +168,19 @@
   </div>
 </section>
 
+<section class="section" aria-labelledby="start-title">
+  <div class="wrap split">
+    <h2 id="start-title">How we’d start</h2>
+    <ol class="rows count-list">
+      <li><h3>You show me the task you repeat</h3></li>
+      <li><h3>I tell you if it’s worth automating</h3></li>
+      <li><h3>We agree on the scope and the price</h3></li>
+      <li><h3>I build it</h3></li>
+      <li><h3>You try it before it goes live</h3></li>
+    </ol>
+  </div>
+</section>
+
 <section class="section" aria-labelledby="cases-title">
   <div class="wrap">
     <h2 id="cases-title">Three examples</h2>
@@ -123,6 +189,19 @@
       <div class="case card"><h3>Quote requests copied by hand</h3><p class="now">Now: requests come in by email. Every evening someone types them into a spreadsheet, and sometimes one gets missed.</p><p class="then">With a workflow: each request goes into the spreadsheet by itself, and the customer gets an email saying it arrived.</p></div>
       <div class="case card"><h3>Six messages to book one visit</h3><p class="now">Now: “Does Tuesday work?” “No, Thursday?” “Morning or afternoon?”</p><p class="then">With a workflow: the customer sees your free times, picks one, and it’s in your calendar.</p></div>
       <div class="case card"><h3>The same five questions, all day</h3><p class="now">Now: you stop working to type your opening hours again.</p><p class="then">With a workflow: a chatbot on your site answers from your own information. When it doesn’t know, it passes the question to you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="qa-title">
+  <div class="wrap split">
+    <h2 id="qa-title">Questions and answers</h2>
+    <div class="rows">
+      <div><h3>Do I have to change the tools I use?</h3><p>No. I connect the tools you already use. If you need a new one, we talk about it before I start.</p></div>
+      <div><h3>What if AI gets something wrong?</h3><p>When the chatbot doesn’t know, it passes the question to a person. A person can always check what goes out.</p></div>
+      <div><h3>Will I pay other monthly costs?</h3><p>Only if a tool you need has its own cost. We talk about that before I start.</p></div>
+      <div><h3>Is $1,000 the whole price?</h3><p>It covers the setup: the scope we agree on, building it, connecting it to your tools and one round of changes. Tools with their own cost and a website are separate.</p></div>
+      <div><h3>What if my task isn’t worth automating?</h3><p>Then I tell you so. The first talk is free, so you haven’t paid anything.</p></div>
     </div>
   </div>
 </section>
@@ -141,20 +220,22 @@
         <div><dt>Email</dt><dd><span data-mail>Use the form or WhatsApp instead</span></dd></div>
       </dl>
     </div>
+    <div>
+    <div class="next"><h3>What happens next</h3><ul class="ticks"><li>I read your message myself.</li><li>I usually reply the same day.</li><li>I tell you if I can help and what the next step is.</li></ul></div>
     <form class="card" id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
       <h3>Or write it here</h3>
       <input type="hidden" name="_subject" value="New message from allex.website, AI workflows">
       <input type="hidden" name="page" value="AI workflows">
       <div class="trap" aria-hidden="true"><label for="f-trap">Leave this empty</label><input id="f-trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
       <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-      <div class="field"><label for="f-contact">Phone or email</label><input id="f-contact" name="contact" type="text" placeholder="+1 555 010 0199 or you@company.com" required></div>
+      <div class="field"><label for="f-contact">Phone or email</label><input id="f-contact" name="contact" type="text" placeholder="+1 555 010 0199" required></div>
       <div class="field"><label for="f-need">What do you need?</label><input id="f-need" name="need" type="text" value="AI workflow" placeholder="Advice, a website, an idea" required></div>
       <div class="field"><label for="f-message">Your message</label><textarea id="f-message" name="message" required></textarea></div>
       <button class="btn" type="submit">Send the message</button>
-      <p class="hand">I usually reply the same day.</p>
       <p class="only">I use this only to answer you. <a href="/privacy">Privacy</a></p>
       <p class="status" id="form-status" role="status" tabindex="-1" hidden></p>
     </form>
+    </div>
   </div>
 </section>
 
@@ -168,6 +249,8 @@
     <li><a href="/ai-workflows">AI workflows</a></li>
     <li><a href="/websites">Websites</a></li>
     <li><a href="/freelance">Freelance</a></li>
+    <li><a href="/work">Work</a></li>
+    <li><a href="/about">About</a></li>
     <li><a href="/check">2 minute check</a></li>
     <li><a href="/privacy">Privacy</a></li>
   </ul>
