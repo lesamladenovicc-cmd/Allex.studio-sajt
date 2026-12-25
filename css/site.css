@@ -217,6 +217,7 @@ html:not(.js) .js-only{display:none}
 .trap{position:absolute;left:-9999px}
 .contact .btn[type=submit]{width:100%;background:var(--coral);color:var(--dark)}
 .contact .hand{color:var(--ink);text-align:center}
+.contact .only{max-width:none;text-align:center}
 .status{padding:16px 18px;border:2px solid var(--edge);border-radius:10px;background:var(--green-soft);color:var(--ink)}
 .foot{border-top:2px solid var(--edge);background:var(--paper)}
 .foot>div{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between;padding-block:28px}

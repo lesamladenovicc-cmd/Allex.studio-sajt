@@ -6,8 +6,8 @@
   /* Email: put together here so bots don't find it in the page */
   document.querySelectorAll('[data-mail]').forEach(function (el) {
     var a = document.createElement('a');
-    a.textContent = el.textContent;
-    a.href = 'mailto:' + el.textContent;
+    a.textContent = ['lesam', 'laden', 'ovicc'].join('') + String.fromCharCode(64) + ['gmail', 'com'].join('.');
+    a.href = 'mailto:' + a.textContent;
     el.replaceWith(a);
   });
 
