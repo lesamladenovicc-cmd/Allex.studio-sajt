@@ -34,7 +34,7 @@
       list.forEach(function (e) { busy[e.isIntersecting ? 'add' : 'delete'](e.target); });
       round.classList.toggle('on', busy.size === 0);
     }, { rootMargin: '-100px 0px 0px 0px' });
-    document.querySelectorAll('.hero, .page-head, #usluge, #kontakt').forEach(function (el) { watch.observe(el); });
+    document.querySelectorAll('.hero, .page-head, #usluge, #kontakt, .has-wa').forEach(function (el) { watch.observe(el); });
 
     /* Gentle fade in, only for things that start below the screen */
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
