@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Alexx</title>
+  <meta name="description" content="This page doesn't exist. Go back to the home page or send me a message.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#07131C">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/young-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.className = 'js'</script>
+  <script src="/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="wrap top">
+  <a class="logo" href="/"><img src="/logo.svg" alt="" width="32" height="28">Aleksandar</a>
+  <nav class="links" aria-label="Main">
+    <a href="/consulting">Consulting</a>
+    <a href="/ai-workflows">AI workflows</a>
+    <a href="/websites">Websites</a>
+    <a href="/freelance">Freelance</a>
+    <a href="#kontakt">Contact</a>
+  </nav>
+  <details class="phone-menu">
+    <summary>Menu</summary>
+    <nav aria-label="Main, phone">
+      <a href="/consulting">Consulting</a>
+      <a href="/ai-workflows">AI workflows</a>
+      <a href="/websites">Websites</a>
+      <a href="/freelance">Freelance</a>
+      <a href="#kontakt">Contact</a>
+    </nav>
+  </details>
+</header>
+
+<main id="main">
+<section class="wrap lost">
+  <h1>There’s nothing at this address</h1>
+  <p class="soft">The page may have moved, or the link has a typo. The home page has everything.</p>
+  <div class="btns"><a class="btn main" href="/">Go to the home page</a></div>
+</section>
+</main>
+
+<section class="section contact" id="kontakt" aria-labelledby="contact-title">
+  <div class="wrap contact-in">
+    <div>
+      <h2 id="contact-title">Or ask me directly</h2>
+      <p class="soft" style="margin:18px 0 28px">Tell me what you were looking for and I’ll point you to it.</p>
+      <a class="btn main" href="https://wa.me/18086982324?text=Hi%20Alexx%2C%20I%20couldn%27t%20find%20a%20page%20on%20your%20site.%20I%20was%20looking%20for%3A%20" target="_blank" rel="noopener">Message me on WhatsApp</a>
+      <dl class="ways">
+        <div><dt>Phone</dt><dd><a href="tel:+381605339990">+381 60 533 9990</a></dd></div>
+        <div><dt>Email</dt><dd><span data-mail>lesamladenovicc&#64;gmail.com</span></dd></div>
+      </dl>
+    </div>
+    <form id="contact-form" action="https://formspree.io/f/mzdkeraq" method="POST">
+      <h3>Or write it here</h3>
+      <input type="hidden" name="_subject" value="New message from allex.website, Page not found">
+      <input type="hidden" name="page" value="Page not found">
+      <div class="trap" aria-hidden="true"><label for="f-trap">Leave this empty</label><input id="f-trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="f-contact">Email or phone</label><input id="f-contact" name="contact" type="text" placeholder="you@company.com or +1 555 010 0199" required></div>
+      <div class="field"><label for="f-need">What do you need?</label><input id="f-need" name="need" type="text" value="" placeholder="Advice, a website, an idea" required></div>
+      <div class="field"><label for="f-message">Your message</label><textarea id="f-message" name="message" required></textarea></div>
+      <button class="btn" type="submit">Send the message</button>
+      <p class="small">I usually reply the same day.</p>
+      <p class="status" id="form-status" role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+
+<footer class="wrap foot">
+  <p>Aleksandar Mladenović, Belgrade, Serbia</p>
+  <ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="/consulting">Consulting</a></li>
+    <li><a href="/ai-workflows">AI workflows</a></li>
+    <li><a href="/websites">Websites</a></li>
+    <li><a href="/freelance">Freelance</a></li>
+  </ul>
+</footer>
+</body>
+</html>

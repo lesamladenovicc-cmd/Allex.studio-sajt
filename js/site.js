@@ -1,0 +1,128 @@
+(function () {
+  'use strict';
+  var WA = 'https://wa.me/18086982324?text=';
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* Email: put together here so bots don't find it in the page */
+  document.querySelectorAll('[data-mail]').forEach(function (el) {
+    var a = document.createElement('a');
+    a.textContent = el.textContent;
+    a.href = 'mailto:' + el.textContent;
+    el.replaceWith(a);
+  });
+
+  /* Phone menu: close with Escape, a click outside or a choice */
+  var menu = document.querySelector('.phone-menu');
+  if (menu) {
+    document.addEventListener('click', function (e) {
+      if (menu.open && (!menu.contains(e.target) || e.target.closest('a'))) menu.open = false;
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+    });
+  }
+
+  var form = $('contact-form');
+  var lastNeed = '';
+
+  /* The menu writes the message */
+  var note = $('note');
+  if (note) {
+    var picks = Array.prototype.slice.call(document.querySelectorAll('.line input'));
+    var nameField = $('note-name'), wordsField = $('note-words'), bar = $('bar');
+
+    var join = function (a) {
+      if (a.length < 2) return a.join('');
+      return a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+    };
+    var chosen = function () { return picks.filter(function (p) { return p.checked; }); };
+    var opening = function () {
+      var name = nameField.value.trim(), c = chosen();
+      return 'Hi Alexx, ' + (name ? 'this is ' + name + '. ' : '') +
+        (c.length ? "I'm interested in " + join(c.map(function (p) { return p.value; })) + '. ' : '');
+    };
+    var message = function () {
+      var c = chosen(), words = wordsField.value.trim();
+      /* "slowing me down" only fits when they picked something for their own business */
+      var own = c.some(function (p) { return !/^p-(freelance|partner|else)$/.test(p.id); });
+      if (c.length) return opening() + (own ? "What's slowing me down: " : 'A bit more about it: ') + words;
+      return opening() + (nameField.value.trim() ? 'Here' : 'here') + "'s what I need: " + words;
+    };
+    var update = function () {
+      var text = message(), href = WA + encodeURIComponent(text), any = chosen().length > 0;
+      $('note-text').textContent = wordsField.value.trim() ? text : text.trim() + ' ...';
+      $('note-wa').href = href;
+      $('bar-wa').href = href;
+      var list = join(chosen().map(function (p) { return p.value; }));
+      $('bar-text').textContent = any ? list.charAt(0).toUpperCase() + list.slice(1) + '. Add a detail' : '';
+      note.classList.toggle('lit', any);
+      showBar();
+    };
+
+    /* On phones the note is below the menu, so a short copy of it stays at the bottom of the screen */
+    var menuSeen = false, noteSeen = false;
+    var showBar = function () {
+      var on = chosen().length > 0 && menuSeen && !noteSeen;
+      bar.classList.toggle('on', on);
+      document.documentElement.classList.toggle('has-bar', on);
+    };
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { menuSeen = e[e.length - 1].isIntersecting; showBar(); }).observe($('sheet'));
+      new IntersectionObserver(function (e) { noteSeen = e[e.length - 1].isIntersecting; showBar(); }, { rootMargin: '0px 0px -120px 0px' }).observe(note);
+    }
+
+    /* Screen readers hear the message after a tick, but not after every letter typed */
+    var say = function (on) { return function () { $('note-text').setAttribute('aria-live', on ? 'polite' : 'off'); update(); }; };
+    picks.forEach(function (p) { p.addEventListener('change', say(true)); });
+    nameField.addEventListener('input', say(false));
+    wordsField.addEventListener('input', say(false));
+    window.addEventListener('pageshow', update); /* the browser can restore old ticks after Back */
+    $('note-form').addEventListener('submit', function (e) { e.preventDefault(); });
+
+    $('note-send').addEventListener('click', function () {
+      if (nameField.value.trim()) form.elements.name.value = nameField.value.trim();
+      var need = chosen().map(function (p) { return p.dataset.name; }).join(', ');
+      /* never overwrite something the visitor typed in the form */
+      if (need && (!form.elements.need.value || form.elements.need.value === lastNeed)) form.elements.need.value = lastNeed = need;
+      if (wordsField.value.trim() && !form.elements.message.value.trim()) form.elements.message.value = wordsField.value.trim();
+      $('kontakt').scrollIntoView();
+      (form.elements.name.value ? form.elements.contact : form.elements.name).focus({ preventScroll: true });
+    });
+    update();
+  }
+
+  /* Contact form */
+  if (form) {
+    var button = form.querySelector('button[type=submit]'), label = button.textContent, status = $('form-status');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (button.disabled) return;
+      button.disabled = true;
+      button.textContent = 'Sending';
+      status.hidden = true;
+      var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 20000);
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' }, signal: stop.signal })
+        .then(function (r) {
+          if (!r.ok) throw new Error('not sent');
+          form.reset();
+          status.textContent = 'Your message is sent. I usually reply the same day.';
+        })
+        .catch(function () {
+          var f = form.elements, a = document.createElement('a');
+          a.href = WA + encodeURIComponent('Hi Alexx, this is ' + f.name.value.trim() + '. I need: ' + f.need.value.trim() + '. ' + f.message.value.trim());
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = 'Send it on WhatsApp';
+          status.textContent = "Your message didn't go through. Your text is still here, so you can try again. ";
+          status.appendChild(a);
+        })
+        .then(function () {
+          clearTimeout(timer);
+          button.disabled = false;
+          button.textContent = label;
+          status.hidden = false;
+          status.focus();
+        });
+    });
+  }
+})();
