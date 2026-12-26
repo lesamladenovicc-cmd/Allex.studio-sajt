@@ -389,6 +389,9 @@ html:not(.js) .js-only{display:none}
 .say{margin-top:18px;padding:22px 24px}
 .say q,.say .q{display:block;margin:8px 0 0;color:var(--ink);font-size:1.1875rem;quotes:none}
 .say .btn{margin-top:16px}
+.shot{margin-top:28px}
+.shot img{display:block;width:100%;height:auto;border-radius:10px}
+.shot figcaption{margin-top:12px}
 .say h3{font-size:1.2rem}
 .say .q{white-space:pre-line}
 .guide .sheet{padding:clamp(18px,3vw,34px)}

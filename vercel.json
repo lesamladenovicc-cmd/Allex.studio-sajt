@@ -3,6 +3,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/templates", "destination": "/guides", "permanent": false },
     { "source": "/img/alexx-square.jpg", "destination": "/img/alexx-mladenovic-belgrade.jpg", "permanent": true },
     { "source": "/og/home.jpg", "destination": "/og/alexx-mladenovic.jpg", "permanent": true }
   ],
