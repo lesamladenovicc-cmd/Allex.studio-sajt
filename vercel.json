@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/img/alexx-square.jpg", "destination": "/img/alexx-mladenovic-belgrade.jpg", "permanent": true },
+    { "source": "/og/home.jpg", "destination": "/og/alexx-mladenovic.jpg", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/fonts/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/(img|og)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
+    { "source": "/(hero-ambient.webp|logo.svg|favicon.svg|favicon.ico|apple-touch-icon.png)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] }
+  ]
+}

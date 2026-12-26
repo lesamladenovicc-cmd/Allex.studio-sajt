@@ -244,6 +244,8 @@ html:not(.js) .js-only{display:none}
 .page-head h1{max-width:12em}
 .lead{max-width:31em;margin-top:28px;font-size:1.1875rem}
 .page-head .btns{margin-top:34px}
+.crumbs{margin-bottom:18px;color:var(--ink-mid)}
+.crumbs a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration-color:var(--ink-soft)}
 .rows>*{padding:17px 0;border-bottom:2px dashed var(--line)}
 .rows>:first-child{padding-top:0}
 .rows h3+p{margin-top:5px}
@@ -457,7 +459,7 @@ html:not(.js) .js-only{display:none}
   html{color-scheme:light}
   body,.sheet,.card{background:#fff;color:#000}
   body{font-size:10.5pt;line-height:1.42}
-  .top,.skip,.float,.bar,.strip,.contact,.foot,.btns,.btn,.alt,.js-only,.no-print,.hero-photo,.page-head::before,.side{display:none!important}
+  .top,.skip,.crumbs,.float,.bar,.strip,.contact,.foot,.btns,.btn,.alt,.js-only,.no-print,.hero-photo,.page-head::before,.side{display:none!important}
   .fade{opacity:1!important;translate:none!important}
   .section,.page-head{padding:0 0 6mm}
   .wrap{max-width:none;padding:0}
