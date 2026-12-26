@@ -249,6 +249,7 @@ html:not(.js) .js-only{display:none}
 .rows>*{padding:17px 0;border-bottom:2px dashed var(--line)}
 .rows>:first-child{padding-top:0}
 .rows h3+p{margin-top:5px}
+.guide .btns .btn{margin-top:0}
 .report{max-width:940px;margin-inline:auto;padding:clamp(28px,4.5vw,60px)}
 .report ol{counter-reset:f;margin-top:26px}
 .report li,.found li{counter-increment:f;display:grid;grid-template-columns:62px minmax(0,1fr);padding:22px 0;border-top:2px dashed var(--line)}
@@ -388,10 +389,12 @@ html:not(.js) .js-only{display:none}
 .say{margin-top:18px;padding:22px 24px}
 .say q,.say .q{display:block;margin:8px 0 0;color:var(--ink);font-size:1.1875rem;quotes:none}
 .say .btn{margin-top:16px}
+.say h3{font-size:1.2rem}
+.say .q{white-space:pre-line}
 .guide .sheet{padding:clamp(18px,3vw,34px)}
 .guide .sheet h3{margin-bottom:14px}
 .log th,.log td{border:1px solid #B9A98A;padding:9px 10px}
-.log th{width:25%}
+.log th{width:20%}
 .log tbody td{height:42px}
 @media screen{.log .more-rows{display:none}}
 
